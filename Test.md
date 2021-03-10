@@ -1,7 +1,7 @@
-This page describes how to use the [https://github.com/aesculus/denonavpcontrol Denon AVP/AVR Control] plugin for the [http://www.mysqueezebox.com/download Logitech Media Server].  Optionally the plugin provides a very rich user experience when combined with a native iTouch application, [http://penguinlovesmusic.de/ iPeng]. The plugin is also supported using native Android applications such as Squeezer and Squeeze Ctrl.
+This page describes how to use the [Denon AVP/AVR Control](https://github.com/aesculus/denonavpcontrol) plugin for the [Logitech Media Server](http://www.mysqueezebox.com/download).  Optionally the plugin provides a very rich user experience when combined with a native iTouch application, [iPeng](http://penguinlovesmusic.de/). The plugin is also supported using native Android applications such as Squeezer and Squeeze Ctrl.
 # Using the Plugin 
 
-First you must install the plugin as described in the [https://github.com/aesculus/denonavpcontrol/blob/master/wiki/InstallationInstructions.wiki installation] wiki page.  Secondly if using the [http://penguinlovesmusic.de/ iPeng] application you must install that application on your iTouch device too or installing the native Android LMS applications Squeezer or Squeeze Ctrl.
+First you must install the plugin as described in the [https://github.com/aesculus/denonavpcontrol/blob/master/wiki/InstallationInstructions.wiki installation] wiki page.  Secondly if using the [iPeng](http://penguinlovesmusic.de/) application you must install that application on your iTouch device too or installing the native Android LMS applications Squeezer or Squeeze Ctrl.
 
 Once the plugin native application(s) is installed, it is fairly straight forward to use, and in many cases there is nothing that you need to be aware of during use. The application is completely transparent with the exception of the optional audio settings adjustments during playback.
 
