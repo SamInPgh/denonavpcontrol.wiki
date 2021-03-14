@@ -34,7 +34,7 @@ To configure the plugin:
 * Choose *Denon AVP/AVR Control*
 
 ## Enable Plugin
-You can toggle the use of the plugin on/off without having to remove it from the[Logitech Media Server](http://www.mysqueezebox.com/download). Check the box and the plugin will be enabled. Unchecking the box and the plugin will ignore any changes made while using the Squeezebox.
+You can toggle the use of the plugin on/off without having to remove it from the [Logitech Media Server](http://www.mysqueezebox.com/download). Check the box and the plugin will be enabled. Unchecking the box and the plugin will ignore any changes made while using the Squeezebox.
 
 ## IP Address of Denon AVP/AVR
 You must enter the IP address (less the "http://") of your AVP/AVR (for example *127.0.0.1*).  Note for this plugin to work you will need to have a fixed IP address set in your AVP/AVR.  You will also need to configure the Denon networking to *turn off Power Saver* mode in the network settings.  Failure to do either of these will result in the plugin not being able to communicate with your amplifier.  See the Denon/Marantz owners manual for instructions on making these settings.
