@@ -58,3 +58,15 @@ V 1.9.2
 
 V 2.0
   * Adds Quick Select delay when powering on AVP/AVR
+
+V 2.1
+* Retracted.
+
+V 2.2
+* Bug fixes.
+
+V 2.3
+* Install fix.
+
+V 3.0
+*Bug fixes, volume improvements
