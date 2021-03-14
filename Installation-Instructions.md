@@ -1,4 +1,4 @@
-This page describes how to install and configure the [https://github.com/aesculus/denonavpcontrol Denon AVP/AVR Control] plugin for the [Logitech Media Server](http://www.mysqueezebox.com/download) .
+This page describes how to install and configure the [Denon AVP/AVR Control](https://github.com/aesculus/denonavpcontrol) plugin for the [Logitech Media Server](http://www.mysqueezebox.com/download) .
 # Setting Up the Squeezebox Player
 This plugin assumes that your Squeezebox player is connected to the AVP/AVR via a digital connection to one of the Denon audio ports and that you have confirmed that audio can be heard from the player through the Denon to your speakers.
 
@@ -12,9 +12,9 @@ To configure the Denon AVP/AVR to work with the plugin you must:
 # Installing the Plugin
 ## For SqueezeCenter 7.3+ or [Logitech Media Server](http://www.mysqueezebox.com/download) 7.7 and Greater
 To install the plugin use the Plugin tab in the Settings menu and check **DENON AVP/AVR Control**, then **Apply**.
-* Note: You will have to restart your LMS server
+* Note: You will have to restart your LMS server which it should prompt you to do
 ## For [SqueezeCenter](http://www.slimdevices.com/pi_features.html)  7.0 - 7.2
-To install the plugin you download the zip file from the Downloads page.  Unzip the file preserving the entire directory structure into the plugins directory of your [http://www.mysqueezebox.com/download Logitech Media Server] server.  Restart the [http://www.mysqueezebox.com/download Logitech Media Server] server for the plugin to be recognized.
+To install the plugin you download the zip file from the Downloads page.  Unzip the file preserving the entire directory structure into the plugins directory of your [Logitech Media Server](http://www.mysqueezebox.com/download) server.  Restart the [http://www.mysqueezebox.com/download Logitech Media Server] server for the plugin to be recognized.
 
 To remove the plugin from the server uncheck the [Denon AVP/AVR Control](https://github.com/aesculus/denonavpcontrol) plugin from the list of Plugins in the [Logitech Media Server](http://www.mysqueezebox.com/download)  web control.
 
@@ -34,13 +34,13 @@ To configure the plugin:
 * Choose *Denon AVP/AVR Control*
 
 ## Enable Plugin
-You can toggle the use of the plugin on/off without having to remove it from the[http://www.mysqueezebox.com/download Logitech Media Server].  Check the box and the plugin will be enabled. Unchecking the box and the plugin will ignore any changes made while using the Squeezebox.
+You can toggle the use of the plugin on/off without having to remove it from the[Logitech Media Server](http://www.mysqueezebox.com/download). Check the box and the plugin will be enabled. Unchecking the box and the plugin will ignore any changes made while using the Squeezebox.
 
 ## IP Address of Denon AVP/AVR
-You must enter the IP address (less the "http://") of your AVP/AVR (for example *127.0.0.1*).  Note for this plugin to work you will need to have a fixed IP address set in your Denon.  You will also need to configure the Denon networking to *turn off Power Saver* mode in the network settings.  Failure to do either of these will result in the plugin not being able to communicate with your Denon amplifier.  See the Denon owners manual for instructions on making these settings.
+You must enter the IP address (less the "http://") of your AVP/AVR (for example *127.0.0.1*).  Note for this plugin to work you will need to have a fixed IP address set in your AVP/AVR.  You will also need to configure the Denon networking to *turn off Power Saver* mode in the network settings.  Failure to do either of these will result in the plugin not being able to communicate with your amplifier.  See the Denon/Marantz owners manual for instructions on making these settings.
 
 ## Delay to Turn AVP/AVR On
-Enter the number of seconds you want to wait for after the Squeezebox is turned on before the AVP/AVR is activated.  If you change the state (ie turn it off) within this period, the plugin will not send the command to the amplifier and it will be essentially cancelled.  The default is zero seconds.
+Enter the number of seconds you want to wait for after the Squeezebox is turned on before the AVP/AVR is activated.  If you change the state (i.e. turn it off) within this period, the plugin will not send the command to the amplifier and it will be essentially cancelled.  The default is zero seconds.
 
 ## Delay to put AVP/AVR in Standby
 Enter the number of seconds you want to wait for after the Squeezebox is turned off before the AVP/AVR is put into standby.  If you change the state (ie turn it on) within this period, the plugin will not send the command to the amplifier and it will be essentially cancelled.  The default is zero seconds.
