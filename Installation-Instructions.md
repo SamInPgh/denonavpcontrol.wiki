@@ -10,9 +10,9 @@ To configure the Denon AVP/AVR to work with the plugin you must:
   * Have your Denon in Standby mode and not Off
 
 # Installing the Plugin
-## For SqueezeCenter 7.3+ or [http://www.mysqueezebox.com/download Logitech Media Server] 7.7 and Greater
-To install the plugin use the Advanced features in the Settings menu and the enter the value of this link into the plugin extension:
-https://github.com/aesculus/denonavpcontrol/blob/master/repo.xml
+## For SqueezeCenter 7.3+ or [Logitech Media Server](http://www.mysqueezebox.com/download) 7.7 and Greater
+To install the plugin use the Plugin tab in the Settings menu and check **DENON AVP/AVR Control**, then **Apply**.
+* Note: You will have to restart your LMS server
 ## For [SqueezeCenter](http://www.slimdevices.com/pi_features.html)  7.0 - 7.2
 To install the plugin you download the zip file from the Downloads page.  Unzip the file preserving the entire directory structure into the plugins directory of your [http://www.mysqueezebox.com/download Logitech Media Server] server.  Restart the [http://www.mysqueezebox.com/download Logitech Media Server] server for the plugin to be recognized.
 
