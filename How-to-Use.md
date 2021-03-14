@@ -23,7 +23,7 @@ When you are done with the Squeezebox and the DENON AVP/AVR simply use your Sque
 # Operation With the Native Applications
 For an advanced user experience with the Squeezebox I highly recommend the native [iPeng](http://penguinlovesmusic.de/) application and an iTouch device or for Android users, Squeezer.  This section will describe how to use the [Denon AVP/AVR Control](https://github.com/aesculus/denonavpcontrol) plugin with these applications.
 ### Turning On and Off the Systems
-There is no change in how you would use the [https://github.com/aesculus/denonavpcontrol Denon AVP/AVR Control] plugin with these apps than you would with the Squeezebox natively.  
+There is no change in how you would use the [Denon AVP/AVR Control](https://github.com/aesculus/denonavpcontrol) plugin with these apps than you would with the Squeezebox natively.  
 
 For iPeng simply select the player that the plugin is configured for and press the Squeezebox player icon at the bottom of the Now Playing screen.  When turned on the player icon will be highlighted. For Squeezer just select the "Turn On" menu item for the appropriate player.
 
@@ -39,7 +39,7 @@ For both applications the easiest way to adjust the volume when the applications
 
 In iPeng simply move the slider on iPeng to the desired audio level and the plugin will calculate the necessary volume on the DENON AVP/AVR and set it accordingly.  This will work in either the individual volume control (second picture) or when grouped (synched with other players - first picture).
 ### Making Adjustments to DENON Audio Settings
-With the [http://penguinlovesmusic.de/ iPeng] application you can make changes to the audio settings on your DENON AVP/AVR while playing music.  Press and hold on the player that is connected to your DENON from the Players screen.  The Player Settings screen will appear with the DENON AVP/AVR Control menu item at the top.  Select the DENON AVP/AVR Control menu item.  The DENON AVP/AVR Control Menu will appear.
+With the [iPeng](http://penguinlovesmusic.de/) application you can make changes to the audio settings on your DENON AVP/AVR while playing music.  Press and hold on the player that is connected to your DENON from the Players screen.  The Player Settings screen will appear with the DENON AVP/AVR Control menu item at the top.  Select the DENON AVP/AVR Control menu item.  The DENON AVP/AVR Control Menu will appear.
 
 * Note: The Dynamic Volume menu will only appear if you have the Dynamic Volume turned on in the Dynamic Equalizer menu.
 
