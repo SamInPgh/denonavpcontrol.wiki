@@ -69,4 +69,4 @@ V 2.3
 * Install fix.
 
 V 3.0
-*Bug fixes, volume improvements
+* Bug fixes, volume improvements
