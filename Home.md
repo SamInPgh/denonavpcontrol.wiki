@@ -1,1 +1,2 @@
-Welcome to the denonavpcontrol wiki!
+# Installation
+# How to Use
