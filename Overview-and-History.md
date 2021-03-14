@@ -20,29 +20,41 @@ V 1.0
   * The user specifies the maximum volume the amplifier can be set to
   * The user can pick an optional on and/or off delay timer
   * The plugin can be enabled/disabled without restarting the [http://www.mysqueezebox.com/download Logitech Media Server] after the initial installation
+
 V 1.1
   * The user can select between Main, Zone 2 and Zone 3
   * Optionally the plugin can set the Squeezebox volume from the amplifier volume at track changes
+
 V 1.2
   * Minor performance support when using multiple synched players
+
 V 1.3
   * Minor performance improvements
+
 V 1.4
   * Repo file now supports SBS 7.4
+
 V 1.5
   * Added the ability to control the DENON audio settings using the iPeng application during playback.
+
 V 1.6
   * Supports 100% volume setting on players with iPeng 1.2.5 and greater.  Volume control has been changed to be less linear with more loudness in the lower settings.
+
 V1.7
   * Supports .5 settings on volume adjustment to Denon
+
 V1.8
   * Supports [http://www.mysqueezebox.com/download Logitech Media Server]
   * Enhancements to the performance of volume settings and receiver options
+
 V 1.9
   * Fixes to the label file
+
 V 1.9.1
   * Fixes for multi zone feature
+
 V 1.9.2
   * Fixes for Quick Select feature when unit already on
+
 V 2.0
   * Adds Quick Select delay when powering on AVP/AVR
