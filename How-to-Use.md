@@ -59,8 +59,21 @@ Select the DENON AVP/AVR Control menu item.  The DENON AVP/AVR Control Menu will
 Pick a sub menu and make changes to the audio settings as is required. The plugin will send these changes to the Denon AVP/AVR for you.  You can see the changes to the audio settings by the checkmark that is to the right of the menu item description.
 
 When you are done with the audio setting just select the arrow at the top of the screen or scroll the screen left or right to return to the Now Playing screen.
-![](https://github.com/aesculus/denonavpcontrol/blob/master/wiki/surround_modes.png)
-### Surround Modes
+
+### [[https://github.com/aesculus/denonavpcontrol/blob/master/wiki/surround_modes.png|width=50px]] Surround Mode
+Use this option to toggle the various surround modes in your receiver during playback. The menu will indicate which option has been selected.
+
+### [[https://github.com/aesculus/denonavpcontrol/blob/master/wiki/room_eq.png|width=50px]] Room Equalizer
+Use this option to change the various room or multi-equalizer settings in your receiver during playback. The menu will indicate which option has been selected.
+
+### [[https://github.com/aesculus/denonavpcontrol/blob/master/wiki/dynamic_sound.png|width=50px]] Dynamic Equalizer
+Use this option to toggle the various dynamic sound modes in your receiver during playback. The menu will indicate which option has been selected.
+
+### [[https://github.com/aesculus/denonavpcontrol/blob/master/wiki/restorer.png|width=50px]] Audio Restorer
+Use this option to toggle the various restorer modes in your receiver during playback. The menu will indicate which option has been selected.
+
+### [[https://github.com/aesculus/denonavpcontrol/blob/master/wiki/sliders_sm.png|width=50px]] Reference Level Offset
+Use this option to the audio reference level in your receiver during playback. The menu will indicate which option has been selected.
 
 ## Known Limitations
 There are a few known limitations in using the native applications and the DenonAvpControl plugin:
