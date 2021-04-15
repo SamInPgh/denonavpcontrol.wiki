@@ -55,7 +55,7 @@ Select the DENON AVP/AVR Control menu item.  The DENON AVP/AVR Control Menu will
 
 ![](https://github.com/aesculus/denonavpcontrol/blob/master/wiki/DenonAvpControlPlayerSettings.jpg)
 
-![](https://github.com/aesculus/denonavpcontrol/blob/master/wiki/DenonAvpControl.jpeg)
+![](https://github.com/aesculus/denonavpcontrol/blob/master/wiki/DenonAvpControlSqueezerSettingsMenu.jpeg)
 
 Pick a sub menu and make changes to the audio settings as is required. The plugin will send these changes to the Denon AVP/AVR for you.  You can see the changes to the audio settings by the checkmark that is to the right of the menu item description.
 
