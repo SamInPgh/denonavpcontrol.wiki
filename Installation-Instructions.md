@@ -71,3 +71,6 @@ Note that when the amplifier is first started, after about 5 seconds the plugin 
 If you wish to be able to change various audio settings on the DENON AVP/AVR during playback such as surround mode, room equalizer, dynamic equalizer, restorer and dynamic volume, enable this checkbox.  An additional Denon AVP/AVR Control menu* will appear in the player menu (iPeng) or in the Settings menu (Squeezer and SqueezeCtrl).
 
 *Note: Do to the nature of how the plugin's menu is supported on each of the app platforms, you will actually see two DenonAvpControl menus on the Settings menu of a control Squeezebox touch.
+
+## Denon AVP Preamplifier ##
+Select this checkbox ONLY if you are connecting this Squeezebox to a Denon AVP preamplifier. DO NOT select this option if you are using an AVR. Some of the menu commands for the AVP are different than for the AVRs and you will loose certain features if you select this inappropriately. The default is for the AVR.
