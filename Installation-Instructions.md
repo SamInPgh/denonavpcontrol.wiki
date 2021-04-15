@@ -28,7 +28,7 @@ Once the plugin is installed and the [Logitech Media Server](http://www.mysqueez
 To configure the plugin:
 
 * Restart the LMS after you have installed the plugin
-* Access the [http://www.mysqueezebox.com/download Logitech Media Server] Web GUI.
+* Access the Logitech Media Server Web GUI.
 * Choose Settings and the player you wish to configure
 * Select the plugins item (tab)
 * Choose *Denon AVP/AVR Control*
@@ -67,5 +67,7 @@ If you wish to have the Denon AVP/AVR volume adjust the Squeezebox volume at eac
 
 Note that when the amplifier is first started, after about 5 seconds the plugin will match the Squeezebox volume to what is currently set on the AVP/AVR.  The AVP/AVR will not have its volume changed until you adjust it via the Squeezebox or [Logitech Media Server](http://www.mysqueezebox.com/download).  It is suggested that you set the *Volume Control* option of the Squeezebox Audio Settings to *Output level is fixed at 100%*.  This will allow all of your volume settings for the Squeezebox that is configured for this plugin to go directly to the Denon AVP/AVR.  This will also eliminate the Squeezebox from altering your audio signal with its DACs, thus resulting in a purer audio signal.
 
-==Enable Audio Settings Menus==
-If you wish to be able to change various audio settings on the DENON AVP/AVR during playback such as surround mode, room equalizer, dynamic equalizer, restorer and dynamic volume, enable this checkbox.  This feature will require a Squeezebox Controller on the native [iPeng](http://penguinlovesmusic.de/) application running on a iPhone, iPad or iPod Touch device.
+## Enable Audio Settings Menus ##
+If you wish to be able to change various audio settings on the DENON AVP/AVR during playback such as surround mode, room equalizer, dynamic equalizer, restorer and dynamic volume, enable this checkbox.  An additional Denon AVP/AVR Control menu* will appear in the player menu (iPeng) or in the Settings menu (Squeezer and SqueezeCtrl).
+
+*Note: Do to the nature of how the plugin's menu is supported on each of the app platforms, you will actually see two DenonAvpControl menus on the Settings menu of a control Squeezebox touch.
