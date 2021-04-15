@@ -36,15 +36,22 @@ in iPeng to turn the system off just select the player icon, or in Squeezer the 
 
 
 ### Making Adjustments to Volume
-For both applications the easiest way to adjust the volume when the applications is focused is to use the devices native volume controls.
+For all applications the easiest way to adjust the volume when the applications is focused is to use the devices native volume controls.
 
-In iPeng simply move the slider on iPeng to the desired audio level and the plugin will calculate the necessary volume on the DENON AVP/AVR and set it accordingly.  This will work in either the individual volume control (second picture) or when grouped (synched with other players - first picture).
+In iPeng simply move the slider on iPeng to the desired audio level and the plugin will calculate the necessary volume on the DENON AVP/AVR and set it accordingly.  Volume changes will work in either the individual volume control of a device or when grouped (synched with other players).
+
 ### Making Adjustments to DENON Audio Settings
-With the [iPeng](http://penguinlovesmusic.de/) application you can make changes to the audio settings on your DENON AVP/AVR while playing music.  Press and hold on the player that is connected to your DENON from the Players screen.  The Player Settings screen will appear with the DENON AVP/AVR Control menu item at the top.  Select the DENON AVP/AVR Control menu item.  The DENON AVP/AVR Control Menu will appear.
+With iPeng, Squeezer and SqueezeCtrl applications you can make changes to the audio settings on your DENON AVP/AVR while playing music.  
+
+For iPeng press and hold on the player that is connected to your DENON from the Players screen.  The Player Settings screen will appear with the DENON AVP/AVR Control menu item at the top. For Squeezer and SqueezeCtrl select the DenonAvpAvrControl menu from the Settings menu.
+
+Select the DENON AVP/AVR Control menu item.  The DENON AVP/AVR Control Menu will appear.
 
 * Note: The Dynamic Volume menu will only appear if you have the Dynamic Volume turned on in the Dynamic Equalizer menu.
 
-* Note: The DENON Avp Control menu will be blank if the player is not turned on or configured to use the plugin.
+* Note: The DENON Avp/Avr Control menu will be blank if the player is not turned on or configured to use the plugin.
+
+* Note: You will not see an option for the DENON Avp/Avr Control if you did not select the menu to be shown in the players menu. See the installation wiki
 
 ![](https://github.com/aesculus/denonavpcontrol/blob/master/wiki/DenonAvpControlPlayerSettings.jpg)
 
