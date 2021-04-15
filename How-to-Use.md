@@ -59,11 +59,11 @@ Select the DENON AVP/AVR Control menu item.  The DENON AVP/AVR Control Menu will
 Pick a sub menu and make changes to the audio settings as is required. The plugin will send these changes to the Denon AVP/AVR for you.  You can see the changes to the audio settings by the checkmark that is to the right of the menu item description.
 
 When you are done with the audio setting just select the arrow at the top of the screen or scroll the screen left or right to return to the Now Playing screen.
+
+
 #### Known Limitations
 There are a few known limitations in using the native applications and the DenonAvpControl plugin:
 
-* The current version of Squeezer and iPeng (1.2.5 or later) will support fixed (100%) volume and the ability to control the volume via the plugin.  You should set the player to 100% fixed output if you wish the plugin to control the volume and for the SB Touch patch the volume at 100% (do not use the menu to set 100% volume).  Version 1.2.5 or later of iPeng is required if you wish to use the player volume set to 100%.
-* The first time you use the plugin with the audio menus, there will be no checkmarks on the menu items to indicate which audio item is currently set.  Once you go to a menu and come back, its setting will be remembered
-* Due to a limitation in how the [Logitech Media Server](http://www.mysqueezebox.com/download) works, the plugin will not be able to show changes in the AVP audio modes that have been done natively (without iPeng) until the user displays the menu twice (goes into the menu, exits the menu and returns to the menu again)
-* There is a few seconds delay for some of the menu icons to show when you first load the DenonAvpControl menu.  Once it is loaded it will then be instantaneous.
-* Currently the plugin does not support the native app SqueezeCtrl at 100% volume. This app sends volume adjustments when at 100% that are not compatible with the plugin and will not adjust your volume. **Your speakers could be damaged**.
+* The current version of Squeezer, SqueezeCtrl and iPeng (1.2.5 or later) will support fixed (100%) volume and the ability to control the volume via the plugin.  You should set the player to 100% fixed output if you wish the plugin to control the volume and for the SB Touch patch the volume at 100% (do not use the menu to set 100% volume).  Version 1.2.5 or later of iPeng is required if you wish to use the player volume set to 100%.
+* There can be a few seconds delay for some of the menu icons to show when you first load the DenonAvpControl menu.  Once it is loaded it will then be instantaneous. This generally only occurs for very slow devices.
+* You must use the plugin at version 4.0 or above with the native app SqueezeCtrl at 100% volume. The older version of the plugin and SqueezeCtrl app sends volume adjustments when at 100% that are not compatible and will not adjust your volume inappropriately. **Your speakers could be damaged**.
