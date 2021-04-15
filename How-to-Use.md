@@ -22,7 +22,7 @@ Optionally if you have selected the ability for the DENON AVP/AVR to send new vo
 When you are done with the Squeezebox and the DENON AVP/AVR simply use your Squeezebox remote or the Squeezebox Server Web GUI and turn off the player. The DENON AVP/AVR will automatically go into Standby mode.
 # Operation With the Native Applications
 For an advanced user experience with the Squeezebox I highly recommend the native [iPeng](http://penguinlovesmusic.de/) application and an iTouch device or for Android users, Squeezer or SqueezeCtrl.  This section will describe how to use the [Denon AVP/AVR Control](https://github.com/aesculus/denonavpcontrol) plugin with these applications.
-### Turning On and Off the Systems
+## Turning On and Off the Systems
 There is no change in how you would use the [Denon AVP/AVR Control](https://github.com/aesculus/denonavpcontrol) plugin with these apps than you would with the Squeezebox natively.  
 
 For iPeng simply select the player that the plugin is configured for and press the Squeezebox player icon at the bottom of the Now Playing screen.  When turned on the player icon will be highlighted. For Squeezer just select the "Turn On" menu item for the appropriate player.
@@ -35,12 +35,12 @@ in iPeng to turn the system off just select the player icon, or in Squeezer the 
 ![](https://raw.githubusercontent.com/aesculus/denonavpcontrol/master/wiki/DenonAvpControlSqueezerMenu.jpg)
 
 
-### Making Adjustments to Volume
+## Making Adjustments to Volume
 For all applications the easiest way to adjust the volume when the applications is focused is to use the devices native volume controls.
 
 In iPeng simply move the slider on iPeng to the desired audio level and the plugin will calculate the necessary volume on the DENON AVP/AVR and set it accordingly.  Volume changes will work in either the individual volume control of a device or when grouped (synched with other players).
 
-### Making Adjustments to DENON Audio Settings
+## Making Adjustments to DENON Audio Settings
 With iPeng, Squeezer and SqueezeCtrl applications you can make changes to the audio settings on your DENON AVP/AVR while playing music.  
 
 For iPeng press and hold on the player that is connected to your DENON from the Players screen.  The Player Settings screen will appear with the DENON AVP/AVR Control menu item at the top. For Squeezer and SqueezeCtrl select the DenonAvpAvrControl menu from the Settings menu.
@@ -59,9 +59,10 @@ Select the DENON AVP/AVR Control menu item.  The DENON AVP/AVR Control Menu will
 Pick a sub menu and make changes to the audio settings as is required. The plugin will send these changes to the Denon AVP/AVR for you.  You can see the changes to the audio settings by the checkmark that is to the right of the menu item description.
 
 When you are done with the audio setting just select the arrow at the top of the screen or scroll the screen left or right to return to the Now Playing screen.
+![](https://github.com/aesculus/denonavpcontrol/blob/master/wiki/surround_modes.png)
+### Surround Modes
 
-
-#### Known Limitations
+## Known Limitations
 There are a few known limitations in using the native applications and the DenonAvpControl plugin:
 
 * The current version of Squeezer, SqueezeCtrl and iPeng (1.2.5 or later) will support fixed (100%) volume and the ability to control the volume via the plugin.  You should set the player to 100% fixed output if you wish the plugin to control the volume and for the SB Touch patch the volume at 100% (do not use the menu to set 100% volume).  Version 1.2.5 or later of iPeng is required if you wish to use the player volume set to 100%.
