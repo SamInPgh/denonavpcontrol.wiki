@@ -69,11 +69,17 @@ Use this option to change the various room or multi-equalizer settings in your r
 ### [[https://github.com/aesculus/denonavpcontrol/blob/master/wiki/dynamic_sound.png|width=50px]] Dynamic Equalizer
 Use this option to toggle the various dynamic sound modes in your receiver during playback. The menu will indicate which option has been selected.
 
+### [[https://github.com/aesculus/denonavpcontrol/blob/master/wiki/dynamic_vol.png|width=50px]] Dynamic Volume
+AVP ONLY
+Use this option to toggle the various dynamic volume modes in your AVP during playback. The menu will indicate which option has been selected.
+Only available when Dynamic Equalizer is set to volume mode.
+
 ### [[https://github.com/aesculus/denonavpcontrol/blob/master/wiki/restorer.png|width=50px]] Audio Restorer
 Use this option to toggle the various restorer modes in your receiver during playback. The menu will indicate which option has been selected.
 
 ### [[https://github.com/aesculus/denonavpcontrol/blob/master/wiki/sliders_sm.png|width=50px]] Reference Level Offset
 Use this option to the audio reference level in your receiver during playback. The menu will indicate which option has been selected.
+Only available when Dynamic Equalizer is on.
 
 ## Known Limitations
 There are a few known limitations in using the native applications and the DenonAvpControl plugin:
