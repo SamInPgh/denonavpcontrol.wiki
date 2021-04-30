@@ -72,4 +72,13 @@ V 3.0
 * Bug fixes, volume sync improvements
 
 V 4.0
-* 
+* Quick Select support for all zones
+* Support CLI mute/unmute command, and AVR muting via pressing hardware vol up and down keys at the same time
+* New icons
+* Bug fixes
+* New app support (SqueezeCtrl and enhancements to Squeezer)
+
+V 4.1
+* Re-send Quick Select command when pause key pressed twice within .25 seconds
+* Support volume sync on track change for all zones
+* Support Quick Select 4 & 5 for newer AVR's
