@@ -46,24 +46,24 @@ Enter the number of seconds you want to wait for after the Squeezebox is turned 
 Enter the number of seconds you want to wait for after the Squeezebox is turned off before the AVP/AVR is put into standby.  If you change the state (ie turn it on) within this period, the plugin will not send the command to the amplifier and it will be essentially cancelled.  The default is zero seconds.
 
 ## Delay for Quick Select
-Enter the number of seconds that you want the plugin to wait after powering on the AVP/AVR if a Quick Select has been chosen.
+Enter the number of seconds that you want the plugin to wait after powering on the AVP/AVR if a Quick Select has been chosen. The default is one second.
 
 ## Quick Select Option
-Select which Quick Select option you would like the AVP to switch to when turning on the Squeezebox from the pull-down.  Choosing *Disabled* means the plugin will ignore this feature.  Note you must have preconfigured your Denon amplifier for the selected Quick Select option for this to be effective.  After four seconds from a Power On command the plugin will request the amplifier to select one of the three Quick Select options, if configured.
+Select which Quick Select option you would like the AVP to switch to when turning on the Squeezebox from the pull-down.  Choosing *Disabled* means the plugin will ignore this feature.  Note you must have preconfigured your Denon amplifier for the selected Quick Select option for this to be effective.  After a minimum of two seconds from a Power On command the plugin will request the amplifier to select one of up to five Quick Select options, if configured, and if supported by your AVP/AVR. Prior to V4.0, Quick Select was only supported for the main zone. All zones are supported in V4.0 and later.
 
 ## Zone Option
-Select the Denon zone you wish the plugin to control.  You may choose between Main, Zone 2 and Zone 3.  The plugin will default to Main.  Note that the Quick Select option will only work on the Main zone.
+Select the Denon zone you wish the plugin to control.  You may choose between Main, Zone 2, Zone 3, and Zone 4, depending on your AVP/AVR's capabilities.  The plugin will default to Main. 
 
 ## Maximum Volume of AVP/AVR
 Enter the maximum volume you want the plugin to adjust the AVP/AVR too when making volume adjustments. 100% volume at the Squeezebox will be limited to this value on the AVP/AVR. It is suggested that you limit the volume to no more than -10.  The Squeezebox volume adjustments will vary from -80 on the Denon to whatever maximum setting you have chosen here.  What is displayed on the Squeezebox will be a ratio of this range.  For example if you set the *Maximum Volume of AVP/AVR* to 0, a 50% setting of the Squeezebox volume would result in the Denon AVP/AVR being set to -40. 
 
 ## Enable Synching the Volume
-If you wish to have the Denon AVP/AVR volume adjust the Squeezebox volume at each track change, enable this checkbox. This will allow volume changes on the Denon to change the Squeezebox volume indicator. Only available for the Main zone.  The default is not to synch the volume except as noted below.  If you don't plan on adjusting the amplifier volume independent of using the Squeezebox adjustment, this will just cause extra commands to be processed by the Denon with no change to the volume indicator of the Squeezebox.
+If you wish to have the Denon AVP/AVR volume adjust the Squeezebox volume at each track change, enable this checkbox. This will allow volume changes on the Denon to change the Squeezebox volume indicator. Only available for the Main zone in releases prior to V4.1. All zones are supported in V4.1 and above.  The default is not to synch the volume except as noted below.  If you don't plan on adjusting the amplifier volume independent of using the Squeezebox adjustment, this will just cause extra commands to be processed by the Denon with no change to the volume indicator of the Squeezebox.
 
 ### Additional Comments on Volume Settings
 *If you are using a native mobile application as your player device you will need to make a modification to enable 100% volume output.  Refer to this forum item for more information: http://forums.slimdevices.com/showthread.php?t=77837 The current version of LMS 7.7.x eliminates the ability to use this feature if you set the player to output 100% Volume from the menu. You must follow the instructions on the forum entry to patch your player to allow for 100% volume without using the menu.
 
-*Note: If you are using the Android native app Squeeze Ctrl, to control the player **DO NOT USE** the 100% volume feature. **YOU CAN DAMANGE YOUR SPEAKERS**.
+*Note: If you are using the Android native app Squeeze Ctrl to control the player, **DO NOT USE** the 100% volume feature. **YOU CAN DAMAGE YOUR SPEAKERS**.
 
 Note that when the amplifier is first started, after about 5 seconds the plugin will match the Squeezebox volume to what is currently set on the AVP/AVR.  The AVP/AVR will not have its volume changed until you adjust it via the Squeezebox or [Logitech Media Server](http://www.mysqueezebox.com/download).  It is suggested that you set the *Volume Control* option of the Squeezebox Audio Settings to *Output level is fixed at 100%*.  This will allow all of your volume settings for the Squeezebox that is configured for this plugin to go directly to the Denon AVP/AVR.  This will also eliminate the Squeezebox from altering your audio signal with its DACs, thus resulting in a purer audio signal.
 
