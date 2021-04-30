@@ -2,11 +2,11 @@ A [Logitech Media Server](http://www.mysqueezebox.com/download) plugin to contro
 SqueezeBox Classic, Receiver, Radio and Touch.
 
 # Introduction
-This Logitech Media Server plugin will turn on and off a networked Denon amplifier/receiver when the Squeezebox is turned on/off or a song is played. The plugin will optionally set one of the Quick Select modes, and set the volume of the Squeezebox to match the amplifier volume. The user can also set a optional on or off delay timer and set the maximum volume level they wish the amplifier to be set to when controlling the Squeezebox. The user can modify the Denon audio settings during playback when using the iPeng application on an iTouch device.
+This Logitech Media Server plugin will turn on and off a networked Denon amplifier/receiver when the Squeezebox is turned on/off or a song is played. The plugin will optionally set one of the Quick Select modes, and set the volume of the Squeezebox to match the amplifier volume. The user can also set a optional on or off delay timer and set the maximum volume level they wish the amplifier to be set to when controlling the Squeezebox. The user can modify the Denon audio settings during playback when using client applications such as iPeng on an iOS device and Squeezer on an Android device.
 
 The plugin uses the Denon serial protocol over a wireless or wired network and therefore a network connection between the [Logitech Media Server](http://www.mysqueezebox.com/download) server and the Denon amplifier must be available. 
 
-The plugin has been tested with the Denon AVP-A1HD and various Denon AVRs and the Squeezebox Receiver and Touch but it should work with any Denon/Marantz amplifier/receiver that supports the Denon serial protocol over a network and other Squeezebox's as well. The plugin has also been tested with the Apple iOS devices (Touch, iPhone and iPad) using the iPeng application and the Android Squeezer application. It should also work with Logitech's smart phone controllers.
+The plugin has been tested with the Denon AVP-A1HD and various Denon AVRs and the Squeezebox Receiver and Touch but it should work with any Denon/Marantz amplifier/receiver that supports the Denon serial protocol over a network and other Squeezebox's as well. The plugin has been tested with Apple iOS devices (Touch, iPhone and iPad) using the iPeng app, and with Android devices using the Squeezer, Squeeze Ctrl, and XSqueezeIt apps. It also works with the Squeezelite-X app under Windows 10 and, of course, with the web-based LMS client app. It should also work with Logitech's smart phone controllers.
 
 # Details
  The plugin supports the following features:
@@ -69,4 +69,7 @@ V 2.3
 * Install fix.
 
 V 3.0
-* Bug fixes, volume improvements
+* Bug fixes, volume sync improvements
+
+V 4.0
+* 
