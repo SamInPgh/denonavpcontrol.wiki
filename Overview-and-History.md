@@ -83,3 +83,5 @@ V 4.1 (beta)
 * Support volume sync on track change for all zones
 * Support Quick Select 4 & 5 for newer AVR's
 * Restore pre-mute volume before processing incremental volume changes while muted
+* Improved menu features
+* Choice for AVP or AVR
