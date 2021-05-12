@@ -6,7 +6,7 @@ This Logitech Media Server plugin will turn on and off a networked Denon amplifi
 
 The plugin uses the Denon serial protocol over a wireless or wired network and therefore a network connection between the [Logitech Media Server](http://www.mysqueezebox.com/download) server and the Denon amplifier must be available. 
 
-The plugin has been tested with the Denon AVP-A1HD and various Denon AVRs and the Squeezebox Receiver and Touch but it should work with any Denon/Marantz amplifier/receiver that supports the Denon serial protocol over a network and other Squeezebox's as well. The plugin has been tested with Apple iOS devices (Touch, iPhone and iPad) using the iPeng app, and with Android devices using the Squeezer, Squeeze Ctrl, and XSqueezeIt apps. It also works with the Squeezelite-X app under Windows 10 and, of course, with the web-based LMS client app. It should also work with Logitech's smart phone controllers.
+The plugin has been tested with the Denon AVP-A1HD and various Denon AVRs and the Squeezebox Receiver and Touch but it should work with any Denon/Marantz amplifier/receiver that supports the Denon serial protocol over a network and other Squeezebox's as well. The plugin has been tested with Apple iOS devices (Touch, iPhone and iPad) using the iPeng app, and with Android devices using the Squeezer, Squeeze Ctrl, and XSqueezeIt apps. It also works with the Squeezelite-X app under Windows 10 and, of course, with the web-based LMS client app and the [Material Skin](https://github.com/CDrummond/lms-material/wiki/Detailed-Information) client. It should also work with Logitech's smart phone controllers.
 
 # Details
  The plugin supports the following features:
