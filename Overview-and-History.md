@@ -78,7 +78,7 @@ V 4.0
 * Bug fixes
 * New app support (SqueezeCtrl and enhancements to Squeezer)
 
-V 4.1
+V 4.1 (beta)
 * Re-send Quick Select command when pause key pressed twice within .25 seconds
 * Support volume sync on track change for all zones
 * Support Quick Select 4 & 5 for newer AVR's
