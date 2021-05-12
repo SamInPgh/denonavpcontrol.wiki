@@ -63,14 +63,16 @@ If you wish to have the Denon AVP/AVR volume adjust the Squeezebox volume at eac
 ### Additional Comments on Volume Settings
 *If you are using a native mobile application as your player device you will need to make a modification to enable 100% volume output.  Refer to this forum item for more information: http://forums.slimdevices.com/showthread.php?t=77837 The current version of LMS 7.7.x eliminates the ability to use this feature if you set the player to output 100% Volume from the menu. You must follow the instructions on the forum entry to patch your player to allow for 100% volume without using the menu.
 
-*Note: If you are using the Android native app Squeeze Ctrl to control the player, **DO NOT USE** the 100% volume feature. **YOU CAN DAMAGE YOUR SPEAKERS**.
+*Note: If you are using the Android native app Squeeze Ctrl to control the player, **DO NOT USE** the 100% volume feature unless you make a change to it's settings. **YOU CAN DAMAGE YOUR SPEAKERS**. Go to "Preferences->Controls->Fixed Volume Send Command" to set the client for 100% volume processing.
+
+*Note: If you are using the Material Skin client then to support 100% output processing make this change: Settings->Server->Material Skin->Fixed volume players => 'Display standard volume control'.
 
 Note that when the amplifier is first started, after about 5 seconds the plugin will match the Squeezebox volume to what is currently set on the AVP/AVR.  The AVP/AVR will not have its volume changed until you adjust it via the Squeezebox or [Logitech Media Server](http://www.mysqueezebox.com/download).  It is suggested that you set the *Volume Control* option of the Squeezebox Audio Settings to *Output level is fixed at 100%*.  This will allow all of your volume settings for the Squeezebox that is configured for this plugin to go directly to the Denon AVP/AVR.  This will also eliminate the Squeezebox from altering your audio signal with its DACs, thus resulting in a purer audio signal.
 
 ## Enable Audio Settings Menus ##
-If you wish to be able to change various audio settings on the DENON AVP/AVR during playback such as surround mode, room equalizer, dynamic equalizer, restorer and dynamic volume, enable this checkbox.  An additional Denon AVP/AVR Control menu* will appear in the player menu (iPeng) or in the Settings menu (Squeezer and SqueezeCtrl).
+If you wish to be able to change various audio settings on the DENON AVP/AVR during playback such as surround mode, room equalizer, dynamic equalizer, restorer and dynamic volume, enable this checkbox.  An additional Denon AVP/AVR Control menu* will appear in the player menu (iPeng) or in the Settings menu (other clients).
 
-*Note: Do to the nature of how the plugin's menu is supported on each of the app platforms, you will actually see two DenonAvpControl menus on the Settings menu of a control Squeezebox touch.
+*Note: Do to the nature of how the plugin's menu is supported on each of the app platforms, you will actually see two DenonAvpControl menus on the Settings menu of a controlled Squeezebox touch.
 
 ## Denon AVP Preamplifier ##
 Select this checkbox ONLY if you are connecting this Squeezebox to a Denon AVP preamplifier. DO NOT select this option if you are using an AVR. Some of the menu commands for the AVP are different than for the AVRs and you will loose certain features if you select this inappropriately. The default is for the AVR.
