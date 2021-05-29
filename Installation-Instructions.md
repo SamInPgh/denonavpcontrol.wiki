@@ -65,7 +65,7 @@ Note that when the amplifier is first started, after about 5 seconds the plugin 
 
 * Note: If you choose not to set your player to output 100% volume or you are connecting your player to the AVP/AVR via the stereo outputs, this plugin will not send any volume changes to the AVP/AVR. Volume will be controlled at the Squeezebox player and send an attenuated volume to the AVP/AVR. It will be up to you to set a reasonable volume on your amplifier to match the desired maximum output of your player. 
 
-* Note: The plugin will check the status of the 100% Volume setting at every power change of the player. It is advised that you make this change with the player at a low volume setting in order to ensure you don't over drive your speakers.
+* Note: The plugin checks the status of the 100% Volume setting during the power on process and is also notified when the status is changed via LMS. It is advised that you make any change to this setting with the player at a low volume level in order to ensure you don't over drive your speakers.
 
 * Note: If you are using a native mobile application as your player device and your LMS version is less 7.7.x, you will need to make a modification to enable 100% volume output.  Refer to this forum item for more information: http://forums.slimdevices.com/showthread.php?t=77837 The current version of LMS eliminates the need for this patch if you set the player to output 100% Volume from the players menu. You must follow the instructions on the forum entry to patch your player to allow for 100% volume without using the menu.
 
