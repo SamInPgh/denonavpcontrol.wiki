@@ -8,24 +8,26 @@ Once the plugin native application(s) is installed, it is fairly straight forwar
 ## Normal Operation
 Once the plugin has been installed and configured it is very simple and transparent to use.  Make sure your DENON AVP/AVR is in Standby mode and connected to the network (wired or wirelessly).  
 ### Turning On the Systems
-To turn on the AVP/AVR you simply turn on your Squeezebox either by using the remote or the web GUI.  You may also optionally press the play button if there is currently a track in your playlist.  This will cause the Squeezebox to turn on and play the track.  This in turn will turn on the DENON AVP/AVR.  If you have set up one of the Quick Select options (highly recommended) the plugin will set your DENON AVP/AVR to the correct input and to all your desired audio settings.
+To turn on the AVP/AVR you simply turn on your player either by using the Squeezebox remote, a client app, or the web GUI.  You may also optionally press the play button if there is currently a track in your playlist.  This will cause the Squeezebox to turn on and play the track.  This in turn will turn on the DENON AVP/AVR.  If you have set up one of the Quick Select options (highly recommended) the plugin will set your DENON AVP/AVR to the correct input and to all your desired audio settings.
 ### Playing a Track
 To play a track simply use your Squeezebox remote or the [Logitech Media Server](http://www.mysqueezebox.com/download) Web GUI as you would normally.  There is no change to this process while using the plugin.  Pausing a track will not affect your DENON AVP/AVR and it will remain connected and on.
 ### Changing the Volume
-If you change the volume using the Squeezebox remote or the Squeezebox Server Web GUI the plugin will capture your changes and automatically send these to the DENON AVP/AVR.  There is about a half second delay between the Squeezebox and the DENON AVP/AVR built into the plugin to keep the Squeezebox from making unnecessary adjustments to the DENON.
+If the LMS player's Volume Control level is configured in the Audio settings to always output at 100%, and you change the volume using the Squeezebox remote, a client app, or the Squeezebox Server Web GUI, the plugin will capture your changes and automatically send them to the DENON AVP/AVR.  There is about a half second delay between the Squeezebox and the DENON AVP/AVR built into the plugin to keep the Squeezebox from making unnecessary adjustments to the DENON. Muting/unmuting requests from the client will also result in a muting of the AVP/AVR.
 
-Optionally if you have selected the ability for the DENON AVP/AVR to send new volume changes the user might have made directly to the AVP/AVR, this will occur at every track change or pause in the player.
+If the player's Volume Control preference is set to "Volume controls adjust outputs", then the LMS player/client will control the volume, acting as the preamp to the DENON's amplifier section, and the DENON's preamp level will not change. Client muting/unmuting requests will also be handled only at the LMS player level.
+
+Optionally if you have selected the menu option for the plugin to synch any volume changes made directly to the AVP/AVR back to the player and you are running with the LMS output level fixed at 100%, this will occur at every track change.
 
 * Note: If you are using the Android native app Squeeze Ctrl, to control the player and you want to use the 100% volume feature, you will have to make a change to that apps settings. Go to Preferences > Controls > Fixed Volume Send Command.
 
-### Turing Off the Systems
-When you are done with the Squeezebox and the DENON AVP/AVR simply use your Squeezebox remote or the Squeezebox Server Web GUI and turn off the player. The DENON AVP/AVR will automatically go into Standby mode.
+### Turning Off the Systems
+When you are done with the Squeezebox and the DENON AVP/AVR simply use your Squeezebox remote, client app, or the Squeezebox Server Web GUI and turn off the player. The DENON AVP/AVR will automatically go into Standby mode.
 # Operation With the Native Applications
-For an advanced user experience with the Squeezebox I highly recommend the native [iPeng](http://penguinlovesmusic.de/) application and an iTouch device or for Android users, Squeezer or SqueezeCtrl.  This section will describe how to use the [Denon AVP/AVR Control](https://github.com/aesculus/denonavpcontrol) plugin with these applications.
+For an advanced user experience with the Squeezebox I highly recommend the native [iPeng](http://penguinlovesmusic.de/) application and an iTouch device or for Android users, Squeezer or Squeeze Ctrl.  This section will describe how to use the [Denon AVP/AVR Control](https://github.com/aesculus/denonavpcontrol) plugin with these applications.
 ## Turning On and Off the Systems
 There is no change in how you would use the [Denon AVP/AVR Control](https://github.com/aesculus/denonavpcontrol) plugin with these apps than you would with the Squeezebox natively.  
 
-For iPeng simply select the player that the plugin is configured for and press the Squeezebox player icon at the bottom of the Now Playing screen.  When turned on the player icon will be highlighted. For Squeezer just select the "Turn On" menu item for the appropriate player.
+For iPeng simply select the player that the plugin is configured for and press the Squeezebox player icon at the bottom of the Now Playing screen.  When turned on the player icon will be highlighted. For Squeezer just select the "Turn On" menu item for the appropriate player. For Squeeze Ctrl, simply tap the power icon next to the desired player.
 
 Note that if your player is off and you press the Play (>) icon, the plugin will automatically turn on the DENON AVP/AVR.  Because of the delay in turning the unit on, the early part of the track will not be heard.
 
@@ -51,7 +53,7 @@ Select the DENON AVP/AVR Control menu item.  The DENON AVP/AVR Control Menu will
 
 * Note: The DENON Avp/Avr Control menu will be blank if the player is not turned on or configured to use the plugin.
 
-* Note: You will not see an option for the DENON Avp/Avr Control if you did not select the menu to be shown in the players menu. See the installation wiki
+* Note: You will not see an option for the DENON Avp/Avr Control if you did not select the menu to be shown in the players menu. See the installation wiki.
 
 ![](https://github.com/aesculus/denonavpcontrol/blob/master/wiki/DenonAvpControlPlayerSettings.jpg)
 ![](https://github.com/aesculus/denonavpcontrol/blob/master/wiki/DenonAvpControlSqueezerSettingsMenu.jpg)
@@ -86,4 +88,4 @@ There are a few known limitations in using the native applications and the Denon
 
 * The current version of Squeezer, SqueezeCtrl and iPeng (1.2.5 or later) will support fixed (100%) volume and the ability to control the volume via the plugin.  You should set the player to 100% fixed output if you wish the plugin to control the volume and for the SB Touch patch the volume at 100% (do not use the menu to set 100% volume).  Version 1.2.5 or later of iPeng is required if you wish to use the player volume set to 100%.
 * There can be a few seconds delay for some of the menu icons to show when you first load the DenonAvpControl menu.  Once it is loaded it will then be instantaneous. This generally only occurs for very slow devices.
-* You must use the plugin at version 4.0 or above with the native app SqueezeCtrl at 100% volume. The older version of the plugin and SqueezeCtrl app sends volume adjustments when at 100% that are not compatible and will not adjust your volume inappropriately. **Your speakers could be damaged**.
+* You must use the plugin at version 4.0 or above with the native app Squeeze Ctrl at 100% volume. The older version of the plugin and SqueezeCtrl app sends volume adjustments when at 100% that are not compatible and will not adjust your volume inappropriately. **Your speakers could be damaged**.
