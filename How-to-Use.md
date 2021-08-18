@@ -6,9 +6,9 @@ First you must install the plugin as described in the [wiki page](https://github
 Once the client app is installed, the plugin is straightforward to use and, in most cases, there is nothing further that you need to be aware of. The plugin is completely transparent to the client with the exception of the optional audio setting menu adjustments available during playback.
 
 ## Normal Operation
-Once the plugin has been installed and configured it is very simple to use.  Make sure your AVP/AVR is in Standby mode and connected to the network (wired or wirelessly).  
+Once the plugin has been installed and configured, it is very easy to use.  Make sure your AVP/AVR is in Standby mode and connected to the network (wired or wirelessly).  
 ### Turning On the Systems
-To turn on the AVP/AVR you simply turn on your player either by using the Squeezebox remote, a client app, or the web GUI.  You may also optionally press the play button if there is currently a track in your playlist.  This will cause the Squeezebox to turn on and play the track.  This in turn will turn on the AVP/AVR.  If you have set up one of the Quick Select options (highly recommended) the plugin will set your AVP/AVR to the correct input and to all your desired audio settings.
+To turn on the AVP/AVR, simply turn on your player either by using the Squeezebox remote, a client app, or the web GUI.  You may also optionally press the play button if there is currently a track in your playlist.  This will cause the Squeezebox to turn on and play the track.  This in turn will turn on the AVP/AVR.  If you have set up one of the Quick Select options (highly recommended) the plugin will set your AVP/AVR to the correct input and to all your desired audio settings.
 ### Playing a Track
 To play a track, simply use your Squeezebox remote or the [Logitech Media Server](http://www.mysqueezebox.com/download) Web GUI as you would normally.  There is no change to this process while using the plugin.  Pausing a track will not affect your AVP/AVR and it will remain connected and on.
 ### Changing the Volume
@@ -22,8 +22,8 @@ Optionally if you have selected the menu option for the plugin to synch any volu
 
 ### Turning Off the Systems
 When you are done with the Squeezebox and the AVP/AVR simply use your Squeezebox remote, client app, or the Squeezebox Server Web GUI and turn off the player. The AVP/AVR will automatically put the appropriate zone amplifier into Standby mode. Beginning with v4.2, the main zone amplifier will only be put into Standby mode if the current input source is the one associated with the player.
-# Operation With the Native Applications
-For an advanced user experience with the Squeezebox, I highly recommend the iOS [iPeng](http://penguinlovesmusic.de/) application and an iTouch device or, for Android users, [Squeezer](https://github.com/kaaholst/android-squeezer).  This section will describe how to use the [Denon AVP/AVR Control](https://github.com/aesculus/denonavpcontrol) plugin with these applications.
+# Operation With the Client Applications
+For an advanced user experienced with the Squeezebox, I highly recommend the iOS [iPeng](http://penguinlovesmusic.de/) application and an iTouch device or, for Android users, [Squeezer](https://github.com/kaaholst/android-squeezer).  This section will describe how to use the [Denon AVP/AVR Control](https://github.com/aesculus/denonavpcontrol) plugin with these applications.
 ## Turning On and Off the Systems
 There is no change in how you would use the [Denon AVP/AVR Control](https://github.com/aesculus/denonavpcontrol) plugin with these apps than you would with the Squeezebox natively.  
 
@@ -43,11 +43,13 @@ For all applications the easiest way to adjust the volume when the applications 
 In iPeng simply move the slider on iPeng to the desired audio level and the plugin will calculate the necessary volume on the AVP/AVR and set it accordingly.  Volume changes will work in either the individual volume control of a device or when grouped (synched with other players).
 
 ## Making Adjustments to DENON Audio Settings
-With the iPeng and Squeezer applications, you can make changes to the audio settings on your DENON AVP/AVR while playing music.  
+With the iPeng and Squeezer applications, you can make changes to the audio settings on your AVP/AVR while playing music.  
 
-For iPeng, press and hold on the player that is connected to your DENON from the Players screen.  The Player Settings screen will appear with the DENON AVP/AVR Control menu item at the top. For Squeezer, select the DenonAvpAvrControl menu from the Settings menu.
+For iPeng, press and hold on the player that is connected to your receiver from the Players screen.  The Player Settings screen will appear with the DENON AVP/AVR Control menu item at the top. For Squeezer, select the DenonAvpAvrControl menu from the Settings menu.
 
 Select the DENON AVP/AVR Control menu item.  The DENON AVP/AVR Control Menu will appear.
+
+* Note: The Preamp Level menu will only appear when running the player in variable output mode (not fixed at 100%).
 
 * Note: The Dynamic Volume menu will only appear if you have the Dynamic Volume turned on in the Dynamic Equalizer menu.
 
@@ -58,15 +60,18 @@ Select the DENON AVP/AVR Control menu item.  The DENON AVP/AVR Control Menu will
 ![](https://github.com/aesculus/denonavpcontrol/blob/master/wiki/DenonAvpControlPlayerSettings.jpg)
 ![](https://github.com/aesculus/denonavpcontrol/blob/master/wiki/DenonAvpControlSqueezerSettingsMenu.jpg)
 
-Pick a sub menu and make changes to the audio settings as is required. The plugin will send these changes to the Denon AVP/AVR for you.  You can see the changes to the audio settings by the checkmark that is to the right of the menu item description or, in the case of volume sliders, by the relative position of the slider control.
+Pick a sub-menu and make changes to the audio settings as desired. The plugin will send these changes to the Denon AVP/AVR for you.  You can see the changes to the audio settings by the checkmark that is to the right of the menu item description or, in the case of volume sliders, by the relative position of the slider control.
 
-When you are done with the audio setting just select the arrow at the top of the screen or scroll the screen left or right to return to the Now Playing screen.
+When you are done with the audio setting, simply select the arrow at the top of the screen or scroll the screen left or right to return to the Now Playing screen.
+
+### [[https://github.com/aesculus/denonavpcontrol/blob/master/wiki/volume.png|width=50px]] Preamp Level
+Use this option to adjust the receiver preamp level when running the player in variable output mode.
 
 ### [[https://github.com/aesculus/denonavpcontrol/blob/master/wiki/surround_modes.png|width=50px]] Surround Mode
-Use this option to toggle the various surround modes in your receiver during playback. The menu will indicate which option has been selected.
+Use this option to select from the various surround modes in your receiver during playback. The menu will indicate which option has been selected.
 
 ### [[https://github.com/aesculus/denonavpcontrol/blob/master/wiki/room_eq.png|width=50px]] Room Equalizer
-Use this option to change the various room or multi-equalizer settings in your receiver during playback. The menu will indicate which option has been selected.
+Use this option to change the room or multi-equalizer settings in your receiver during playback. The menu will indicate which option has been selected.
 
 ### [[https://github.com/aesculus/denonavpcontrol/blob/master/wiki/dynamic_sound.png|width=50px]] Dynamic Equalizer
 Use this option to toggle the various dynamic sound modes in your receiver during playback. The menu will indicate which option has been selected.
@@ -77,11 +82,14 @@ Use this option to toggle the various dynamic volume modes in your AVP during pl
 Only available when Dynamic Equalizer is set to volume mode.
 
 ### [[https://github.com/aesculus/denonavpcontrol/blob/master/wiki/restorer.png|width=50px]] Audio Restorer
-Use this option to toggle the various restorer modes in your receiver during playback. The menu will indicate which option has been selected.
+Use this option to select from the various restorer modes in your receiver during playback. The menu will indicate which option has been selected.
 
 ### [[https://github.com/aesculus/denonavpcontrol/blob/master/wiki/sliders_sm.png|width=50px]] Reference Level Offset
 Use this option to set the audio reference level in your receiver during playback. The menu will indicate which option has been selected.
 Only available when Dynamic Equalizer is on.
+
+### [[https://github.com/aesculus/denonavpcontrol/blob/master/wiki/channel.png|width=50px]] Channel Levels
+Use this option to adjust the channel levels in your receiver during playback via slider controls. For the main zone, the channels displayed are based on the 'Multichannel stereo configuration' dropdown selection in the plugin setup menu. For example, if '3.1' is selected, 4 sliders are shown -- Left Front, Center, Right Front, and Subwoofer. For secondary zones, which are limited to stereo mode, only 2 sliders are displayed.
 
 ## Known Limitations
 There are a few known limitations in using the native applications and the DenonAvpControl plugin:
