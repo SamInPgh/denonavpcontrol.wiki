@@ -38,18 +38,18 @@ in iPeng, to turn the system off just select the player icon, or in Squeezer the
 
 
 ## Making Adjustments to Volume
-For all applications the easiest way to adjust the volume when the applications is focused is to use the device's native volume controls.
+For all client applications, the easiest way to adjust the volume when the app is focused is to use the device's native volume controls.
 
-In iPeng simply move the slider on iPeng to the desired audio level and the plugin will calculate the necessary volume on the AVP/AVR and set it accordingly.  Volume changes will work in either the individual volume control of a device or when grouped (synched with other players).
+In iPeng, simply move the slider on iPeng to the desired audio level and the plugin will calculate the necessary volume on the AVP/AVR and set it accordingly.  Volume changes will work in either the individual volume control of a device or when grouped (synched with other players).
 
-## Making Adjustments to DENON Audio Settings
+## Making Adjustments to the AVP/AVR Audio Settings
 With the iPeng and Squeezer applications, you can make changes to the audio settings on your AVP/AVR while playing music.  
 
 For iPeng, press and hold on the player that is connected to your receiver from the Players screen.  The Player Settings screen will appear with the DENON AVP/AVR Control menu item at the top. For Squeezer, select the DenonAvpAvrControl menu from the Settings menu.
 
 Select the DENON AVP/AVR Control menu item.  The DENON AVP/AVR Control Menu will appear.
 
-* Note: The Preamp Level menu will only appear when running the player in variable output mode (not fixed at 100%).
+* Note: The Preamp Volume menu will only appear when running the player in variable output mode (not fixed at 100%).
 
 * Note: The Dynamic Volume menu will only appear if you have the Dynamic Volume turned on in the Dynamic Equalizer menu.
 
@@ -64,7 +64,7 @@ Pick a sub-menu and make changes to the audio settings as desired. The plugin wi
 
 When you are done with the audio setting, simply select the arrow at the top of the screen or scroll the screen left or right to return to the Now Playing screen.
 
-### [[https://github.com/aesculus/denonavpcontrol/blob/master/wiki/volume.png|width=50px]] Preamp Level
+### [[https://github.com/aesculus/denonavpcontrol/blob/master/wiki/volume.png|width=50px]] Preamp Volume
 Use this option to adjust the receiver preamp level when running the player in variable output mode.
 
 ### [[https://github.com/aesculus/denonavpcontrol/blob/master/wiki/surround_modes.png|width=50px]] Surround Mode
@@ -88,7 +88,7 @@ Use this option to select from the various restorer modes in your receiver durin
 Use this option to set the audio reference level in your receiver during playback. The menu will indicate which option has been selected.
 Only available when Dynamic Equalizer is on.
 
-### [[https://github.com/aesculus/denonavpcontrol/blob/master/wiki/channel.png|width=50px]] Channel Levels
+### [[https://github.com/aesculus/denonavpcontrol/blob/master/wiki/channel.png|width=50px]] Channel Level Adjustment
 Use this option to adjust the channel levels in your receiver during playback via slider controls. For the main zone, the channels displayed are based on the 'Multichannel stereo configuration' dropdown selection in the plugin setup menu. For example, if '3.1' is selected, 4 sliders are shown -- Left Front, Center, Right Front, and Subwoofer. For secondary zones, which are limited to stereo mode, only 2 sliders are displayed.
 
 ## Known Limitations
