@@ -1,18 +1,18 @@
 This page describes how to install and configure the [Denon AVP/AVR Control](https://github.com/aesculus/denonavpcontrol) plugin for the [Logitech Media Server](http://www.mysqueezebox.com/download) .
 # Setting Up the Squeezebox Player
-This plugin assumes that your Squeezebox player is connected to the AVP/AVR via a digital connection to one of the Denon audio ports and that you have confirmed that audio can be heard from the player through the Denon to your speakers.
+This plugin assumes that each of your Squeezebox players is connected to an AVP/AVR via a digital connection to one of the Denon audio ports and you have confirmed that audio can be heard from the player through the Denon to your speakers.
 
 # Configuring the Denon
-To configure the Denon AVP/AVR to work with the plugin you must:
+To configure a Denon AVP/AVR to work with the plugin you must:
 
-  * Set a fixed IP Address in the Denon AVP/AVR
-  * Turn Standby Mode Power Saving to OFF
+  * Set a fixed IP Address for the AVP/AVR in your network
+  * Turn 'Standby Mode Power Saving' to OFF
   * Have your Denon in Standby mode and not Off
 
 # Installing the Plugin
 ## For SqueezeCenter 7.3+ or [Logitech Media Server](http://www.mysqueezebox.com/download) 7.7 and Greater
 To install the plugin use the Plugin tab in the Settings menu and check **DENON AVP/AVR Control**, then **Apply**.
-* Note: You will have to restart your LMS server which it should prompt you to do
+* Note: You will have to restart your LMS server, which it should prompt you to do
 ## For [SqueezeCenter](http://www.slimdevices.com/pi_features.html)  7.0 - 7.2
 To install the plugin, download the zip file from the Downloads page.  Unzip the file, preserving the entire directory structure, into the plugins directory of your [Logitech Media Server](http://www.mysqueezebox.com/download).  Restart the [server](http://www.mysqueezebox.com/download) for the plugin to be recognized.
 
@@ -21,23 +21,22 @@ To remove the plugin from the server uncheck the [Denon AVP/AVR Control](https:/
 See the [SlimDevices](http://www.slimdevices.com/)  website for more information on how to install plugins.
 
 # Configuring the Plugin
-The [Denon AVP/AVR Control](https://github.com/aesculus/denonavpcontrol) plugin is completely configured from the [Logitech Media Server](http://www.mysqueezebox.com/download) Web GUI.  There is nothing to be done on the Squeezebox. The settings are done via the server web application.
+The [Denon AVP/AVR Control](https://github.com/aesculus/denonavpcontrol) plugin is completely configured from the [Logitech Media Server](http://www.mysqueezebox.com/download) Web GUI.  There is nothing to be done on the Squeezebox player. The settings are done via the server web application.
 
-Once the plugin is installed and the [Logitech Media Server](http://www.mysqueezebox.com/download) has been restarted, you can configure the plugin for your Squeezebox.  Note that you can have as many instances of the plugin as you have Squeezeboxes.  The settings and control of the plugin are specific to each Squeezebox.  It is strongly suggested that you do not have any more than one Squeezebox control a given AVP/AVR zone.  You could, however, have multiple Denon amplifiers/zones in your system, each controlled separately by a different Squeezebox and [Denon AVP/AVR Control](https://github.com/aesculus/denonavpcontrol) plugin.  The audio menu features of the plugin, aside from the preamp and channel level volume controls, are only valid for the Main zone of the AVP/AVR.
+Once the plugin is installed and the [Logitech Media Server](http://www.mysqueezebox.com/download) has been restarted, you can configure the plugin for each if your SB players.  Note that you can have as many instances of the plugin as you have SB players.  The settings and control of the plugin are specific to each player.  It is strongly suggested that you do not have more than one SB player control a given AVP/AVR zone.  You could, however, have multiple Denon amplifiers/zones in your system, each controlled separately by a different Squeezebox player and corresponding [Denon AVP/AVR Control](https://github.com/aesculus/denonavpcontrol) plugin instance.  The audio menu features of the plugin, aside from the preamp and channel level volume controls, are only valid for the Main zone of the AVP/AVR.
 
 To configure the plugin:
 
 * Restart the LMS after you have installed the plugin
-* Access the Logitech Media Server Web GUI.
-* Choose Settings and the player you wish to configure
-* Select the plugins item (tab)
-* Choose *Denon AVP/AVR Control*
+* Access the Logitech Media Server Settings Web GUI.
+* Choose the Player tab and the player you wish to configure
+* Select the 'DENON AVP/AVR Control' menu tab
 
 ## Enable Plugin
 You can toggle the use of the plugin on/off without having to remove it from the [Logitech Media Server](http://www.mysqueezebox.com/download). Check the box and the plugin will be enabled. Unchecking the box and the plugin will ignore any changes made while using the Squeezebox.
 
 ## IP Address of Denon AVP/AVR
-You must enter the IP address (less the "http://") of your AVP/AVR (for example *127.0.0.1*).  Note for this plugin to work you will need to have a fixed IP address set in your AVP/AVR.  You will also need to configure the Denon networking to *turn off Power Saver* mode in the network settings.  Failure to do either of these will result in the plugin not being able to communicate with your AVP/AVR.  See the Denon/Marantz owners manual for instructions on making these settings.
+You must enter the IP address (less the "http://") of your AVP/AVR (for example *127.0.0.1*).  Note for this plugin to work you will need to have a fixed IP address set for your AVP/AVR.  You will also need to configure the Denon networking to *turn off Power Saver* mode in the network settings.  Failure to do either of these will result in the plugin not being able to communicate with your AVP/AVR.  See the Denon/Marantz owners manual for instructions on making these settings.
 
 ## Delay to Turn AVP/AVR On
 Enter the number of seconds you want to wait for after the Squeezebox is turned on before the AVP/AVR is activated.  If you change the state (i.e. turn it off) within this period, the plugin will not send the command to the amplifier and it will be essentially cancelled.  The default is zero seconds.
