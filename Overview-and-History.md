@@ -87,3 +87,12 @@ V 4.1
 * Menu choice for AVP or AVR
 * Disable AVP/AVR volume and muting functionality when not using player output level fixed at 100%
 * Allow for on-the-fly switching between fixed and variable player output level
+
+V 4.2
+* Don't power off the AVP/AVR when player is turned off and the input source has been changed
+* Add channel volume slider controls to the client plugin menu for all zones
+* Add preamp volume slider to the client plugin menu for all zones when the player is in variable output mode (not fixed at 100%)
+* Reset AVP/AVR volume back to its initial value prior to dynamically switching from variable to fixed output mode
+* Fortify the initial client plugin menu population logic to allow for retrying failed calls, and only repopulate the menu when the player is power cycled or the Quick Select is reinvoked via the double pause shortcut
+* Add relative dB values to the maximum AVP/AVR volume setting in the plugin setup menu
+* Prevent the Squeezebox Touch from setting the AVP/AVR volume to 100% when switching from variable to fixed output mode due to a firmware bug
