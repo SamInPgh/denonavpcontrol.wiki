@@ -1,6 +1,6 @@
 This page describes how to install and configure the [Denon AVP/AVR Control](https://github.com/aesculus/denonavpcontrol) plugin for the [Logitech Media Server](http://www.mysqueezebox.com/download) .
 # Setting Up the Squeezebox Player
-This plugin assumes that each of your Squeezebox players is connected to an AVP/AVR via a digital connection to one of the Denon audio ports and you have confirmed that audio can be heard from the player through the Denon to your speakers.
+This plugin assumes that each of the Squeezebox players you want to use with it is connected to an AVP/AVR via a digital connection to one of the Denon audio ports, and you have confirmed that audio can be heard from the player through the Denon to your speakers.
 
 # Configuring the Denon
 To configure a Denon AVP/AVR to work with the plugin you must:
@@ -23,7 +23,7 @@ See the [SlimDevices](http://www.slimdevices.com/)  website for more information
 # Configuring the Plugin
 The [Denon AVP/AVR Control](https://github.com/aesculus/denonavpcontrol) plugin is completely configured from the [Logitech Media Server](http://www.mysqueezebox.com/download) Web GUI.  There is nothing to be done on the Squeezebox player. The settings are done via the server web application.
 
-Once the plugin is installed and the [Logitech Media Server](http://www.mysqueezebox.com/download) has been restarted, you can configure the plugin for each of your SB players.  Note that you can have as many instances of the plugin as you have SB players.  The settings and control of the plugin are specific to each player.  It is strongly suggested that you do not have more than one SB player control a given AVP/AVR zone.  You could, however, have multiple Denon amplifiers/zones in your system, each controlled separately by a different Squeezebox player and corresponding [Denon AVP/AVR Control](https://github.com/aesculus/denonavpcontrol) plugin definition.  The audio menu features of the plugin, aside from the preamp and channel level volume controls, are only valid for the Main zone of the AVP/AVR.
+Once the plugin is installed and the [Logitech Media Server](http://www.mysqueezebox.com/download) has been restarted, you can configure the plugin for each of your SB players.  Note that you can have as many instances of the plugin as you have SB players.  The settings and control of each instance are specific to a particular player.  It is strongly suggested that you do not have more than one SB player control a given AVP/AVR zone.  You could, however, have multiple Denon amplifiers/zones in your system, each controlled separately by a different Squeezebox player and corresponding [Denon AVP/AVR Control](https://github.com/aesculus/denonavpcontrol) plugin instance.  The client audio control menu features of the plugin, aside from the preamp and channel level volume controls, are only valid for the Main zone of the AVP/AVR.
 
 To configure the plugin:
 
@@ -56,7 +56,7 @@ Select the Denon zone you wish the plugin to control.  You may choose between Ma
 ## Multichannel stereo configuration
 This setting is used by the client plugin audio control menu to determine which channels to display in the *Channel Level Adjustment* menu.  Select the speaker configuration corresponding most closely to that of the AVR zone being controlled by the player. Use the default of *3.1* for systems that do not include surround speakers. Otherwise, choose the appropriate option from the list. 
 
-* Note: All secondary zones will ignore this setting and default to stereo mode.
+* Note: All players controlling secondary AVP/AVR zones will ignore this setting and default to stereo mode.
 
 ## Maximum Volume of AVP/AVR
 Enter the maximum volume you want the plugin to adjust the AVP/AVR to when making volume adjustments. 100% volume at the Squeezebox will be limited to this value on the AVP/AVR. It is suggested that you limit the volume to no more than 70 (-10dB).  The Squeezebox volume adjustments will vary from 0 (-80dB) on the Denon to whatever maximum setting you have chosen here.  What is displayed on the Squeezebox will be an approximate ratio of this range (subject to a slightly non-linear algorithm).  For example if you set the *Maximum Volume of AVP/AVR* to 80 (0dB), a 50% setting of the Squeezebox volume would result in the Denon AVP/AVR being set to about 40 (-40dB). 
