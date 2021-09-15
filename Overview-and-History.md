@@ -96,3 +96,6 @@ V 4.2
 * Fortify the initial client plugin menu population logic to allow for retrying failed calls, and only repopulate the menu when the player is power cycled or the Quick Select is reinvoked via the double pause shortcut
 * Add relative dB values to the maximum AVP/AVR volume setting in the plugin setup menu
 * Prevent the Squeezebox Touch from setting the AVP/AVR volume to 100% when switching from variable to fixed output mode due to a firmware bug
+
+V 4.2.1
+* Bug fixes
