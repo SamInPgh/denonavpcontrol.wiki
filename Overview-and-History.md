@@ -99,3 +99,8 @@ V 4.2
 
 V 4.2.1
 * Bug fixes
+
+V 4.3
+* Add the ability to invoke any defined Quick Select command from the client plugin menu.
+* Populate the client plugin menu variables immediately upon invocation of a Quick Select command.
+* Improve error handling and overall stability.
