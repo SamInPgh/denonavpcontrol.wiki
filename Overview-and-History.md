@@ -103,4 +103,5 @@ V 4.2.1
 V 4.3
 * Add the ability to invoke any defined Quick Select command from the client plugin menu.
 * Populate the client plugin menu variables immediately upon invocation of a Quick Select command.
+* Add support in the plugin menu to specify Quick Select 4 or 5 for newer AVR models.
 * Improve error handling and overall stability.
