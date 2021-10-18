@@ -91,6 +91,9 @@ Only available when Dynamic Equalizer is on.
 ### [[https://github.com/aesculus/denonavpcontrol/blob/master/wiki/channel.png|width=50px]] Channel Level Adjustment
 Use this option to adjust the channel levels in your receiver during playback via slider controls. For the main zone, the channels displayed are based on the 'Multichannel stereo configuration' dropdown selection in the plugin setup menu. For example, if '3.1' is selected, 4 sliders are shown -- Left Front, Center, Right Front, and Subwoofer. For secondary zones, which are limited to stereo mode, only 2 sliders are displayed.
 
+### [[https://github.com/aesculus/denonavpcontrol/blob/master/wiki/subwoofer.png|width=50px]] Quick Select
+Use this option to invoke any of up to five Quick Select commands configured for the AVR. The Quick Select that was specified in the plugin setup menu for the active Squeezebox player will be highlighted by default. If the selected Quick Select command is not defined in the AVR, no action will be taken.
+
 ## Known Limitations
 There are a few known limitations in using the native applications and the DenonAvpControl plugin:
 
