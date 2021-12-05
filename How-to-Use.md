@@ -29,7 +29,7 @@ There is no change in how you would use the [Denon AVP/AVR Control](https://gith
 
 For iPeng, simply select the player that the plugin is configured for and press the Squeezebox player icon at the bottom of the Now Playing screen.  When turned on the player icon will be highlighted. For Squeezer just select the "Turn On" menu item for the appropriate player.
 
-Note that if your player is off and you press the Play (>) icon, the plugin will automatically turn on the AVP/AVR.  Because of the delay in turning the unit on, the early part of the track will not be heard if you are running a plugin version prior to v4.3.1.
+Note that if your player is off and you press the Play (>) icon, the plugin will automatically turn on the AVP/AVR.  Because of the delay in turning the unit on, the early part of the track will not be heard if you are running a plugin version prior to v4.3.2.
 
 In iPeng, to turn the system off just select the player icon. In Squeezer, select the menu item. It will become un-highlighted and the Denon AVP/AVR will automatically go into Standby mode.  
 
