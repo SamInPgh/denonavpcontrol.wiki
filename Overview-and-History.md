@@ -106,7 +106,7 @@ V 4.3
 * Add support in the plugin menu to specify Quick Select 4 or 5 for newer AVR models.
 * Improve error handling and overall stability.
 
-V 4.3.1
+V 4.3.2
 * Change the labeling in the Quick Select audio menu to show the associated player name instead of "SB Player".
 * Delay the start of playback when powering on the AVR via a "play" command until the plugin is fully initialized and ready.
 * Bug fixes.
