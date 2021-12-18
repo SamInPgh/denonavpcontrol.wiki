@@ -110,3 +110,6 @@ V 4.3.2
 * Change the labeling in the Quick Select audio menu to show the associated player name instead of "SB Player".
 * Delay the start of playback when powering on the AVR via a "play" command until the plugin is fully initialized and ready.
 * Bug fixes.
+
+V 4.3.3
+* Fix a Windows-specific bug introduced in v4.3.2.
