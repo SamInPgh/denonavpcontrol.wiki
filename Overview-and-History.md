@@ -113,3 +113,8 @@ V 4.3.2
 
 V 4.3.3
 * Fix a Windows-specific bug introduced in v4.3.2.
+
+V 4.4
+* Add the ability in the Quick Select menu to save the current AVR audio settings to the Quick Select command defined for the active player.
+* Add support for a syntax change in the PSRSTR command introduced in the newer (X-series) AVR's.
+* Prevent the player from setting the absolute volume to 100% when running with volume fixed at 100% as a workaround for a bug in some implementations of the player firmware/software.
