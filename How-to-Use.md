@@ -1,7 +1,7 @@
 This page describes how to use the [Denon AVP/AVR Control](https://github.com/aesculus/denonavpcontrol) plugin for the [Logitech Media Server](http://www.mysqueezebox.com/download).  In addition to providing for basic control of the AVP/AVR, the plugin can optionally provide a rich user experience when combined with certain client applications, including [iPeng](http://penguinlovesmusic.de/) (iOS) and [Squeezer](https://github.com/kaaholst/android-squeezer) (Android).
 # Using the Plugin 
 
-First you must install the plugin as described in the [wiki page](https://github.com/aesculus/denonavpcontrol/wiki/Installation-Instructions).  Secondly if using the [iPeng](http://penguinlovesmusic.de/) or [Squeezer](https://github.com/kaaholst/android-squeezer) client apps, you must install those on the appropriate client devices.
+First you must install the plugin as described in the [wiki page](https://github.com/aesculus/denonavpcontrol/wiki/Installation-Instructions).  Secondly, if using the [iPeng](http://penguinlovesmusic.de/) or [Squeezer](https://github.com/kaaholst/android-squeezer) client apps, you must install those on the appropriate client devices.
 
 Once the client app is installed, the plugin is straightforward to use and, in most cases, there is nothing further that you need to be aware of. The plugin is completely transparent to the client with the exception of the optional audio setting menu adjustments available during playback.
 
@@ -14,7 +14,7 @@ To play a track, simply use your Squeezebox remote or the [Logitech Media Server
 ### Changing the Volume
 If the LMS player's Volume Control is configured in the Audio settings to always output at 100%, and you change the volume using the Squeezebox remote, a client app, or the Squeezebox Server Web GUI, the plugin will capture your changes and automatically send them to the AVP/AVR.  Multiple volume changes received by the plugin within an interval of one-half second are cached and aggregated in order to avoid overloading the Denon with excessive commands. Muting/unmuting requests from the client will also result in muting/unmuting of the AVP/AVR.
 
-If the player's Volume Control preference in the Audio settings menu is set to "Volume controls adjust outputs" (variable output mode), then the LMS player/client will control the volume, acting as the preamp to the Denon's amplifier section, and the Denon's preamp level will not change. Client muting/unmuting requests will also be handled at the LMS player level rather than by the AVP/AVR. Beginning with v4.2 of the plugin, the AVP/AVR's preamp level can be adjusted via the client plugin menu (iPeng and Squeezer only) when running in variable output mode (see below).
+If the player's Volume Control preference in the Audio settings menu is set to "Volume controls adjust outputs" (variable output mode), then the LMS player/client will control the volume, acting as the preamp to the AVR's amplifier section, and the Denon's preamp level will not change. Client muting/unmuting requests will also be handled at the LMS player level rather than by the AVP/AVR. Beginning with v4.2 of the plugin, the AVP/AVR's preamp level can be adjusted via the client plugin menu (iPeng and Squeezer only) when running in variable output mode (see below).
 
 Optionally, if you have selected the setup menu option for the plugin to synch any volume changes made directly to the AVP/AVR back to the player and you are running with the LMS output level fixed at 100%, the volume synchronization will occur at every track change. This option should only be selected if the AVP/AVR remote is often used to change the volume while the plugin is in use. Otherwise, it serves no purpose and adds unnecessary network overhead.
 
@@ -49,18 +49,20 @@ For iPeng, press and hold on the player that is connected to your receiver from 
 
 Select the DENON AVP/AVR Control menu item.  The DENON AVP/AVR Control Menu will appear.
 
+Beginning with version 4.5 of the plugin, an informational bar is displayed at the top of the menu, showing the AVR model, IP Address, and zone being used by the current player.
+
 * Note: The Preamp Volume menu will only appear when running the player in variable output mode (not fixed at 100%).
 
 * Note: The Dynamic Volume menu will only appear if you have the Dynamic Volume turned on in the Dynamic Equalizer menu.
 
 * Note: The DENON Avp/Avr Control menu will be blank if the player is not turned on or is not configured to use the plugin.
 
-* Note: You will not see an option for the DENON Avp/Avr Control if you did not select the menu to be shown in the players menu. See the installation wiki.
+* Note: You will not see an option for the DENON Avp/Avr Control if you did not select the menu to be shown in the player's plugin menu. See the installation wiki.
 
 ![](https://github.com/aesculus/denonavpcontrol/blob/master/wiki/DenonAvpControlPlayerSettings.jpg)
 ![](https://github.com/aesculus/denonavpcontrol/blob/master/wiki/DenonAvpControlSqueezerSettingsMenu.jpg)
 
-Pick a sub-menu and make changes to the audio settings as desired. The plugin will send these changes to the Denon AVP/AVR for you.  You can see the changes to the audio settings by the checkmark that is to the right of the menu item description or, in the case of volume sliders, by the relative position of the slider control.
+Pick a sub-menu and make changes to the audio settings as desired. The plugin will send these changes to the AVP/AVR for you.  You can see the changes to the audio settings by the checkmark that is to the right of the menu item description or, in the case of volume sliders, by the relative position of the slider control.
 
 When you are done with the audio setting, simply select the arrow at the top of the screen or scroll the screen left or right to return to the Now Playing screen.
 
@@ -92,7 +94,7 @@ Only available when Dynamic Equalizer is on.
 Use this option to adjust the channel levels in your receiver during playback via slider controls. For the main zone, the channels displayed are based on the 'Multichannel stereo configuration' dropdown selection in the plugin setup menu. For example, if '3.1' is selected, 4 sliders are shown -- Left Front, Center, Right Front, and Subwoofer. For secondary zones, which are limited to stereo mode, only 2 sliders are displayed.
 
 ### [[https://github.com/aesculus/denonavpcontrol/blob/master/wiki/subwoofer.png|width=50px]] Quick Select
-Use this option to invoke any of up to five Quick Select commands configured for the AVR. The Quick Select that was specified in the plugin setup menu (if any) for the active Squeezebox player will be highlighted by default and labeled with the name of the player. If the selected Quick Select command is not defined in the AVR, no action will be taken. Beginning with v4.4 of the plugin, this menu also supports saving the current audio settings of the AVR to the Quick Select definition in use by the active player.
+Use this option to execute any of up to five Quick Select (Denon) or Smart Select (Marantz) commands configured for the AVR and zone. The last Quick Select that was invoked by the plugin (if any) on behalf of the active Squeezebox player will be highlighted. Those Quick Selects which are associated with an LMS player connected to the current AVR and zone are labeled with the name of that player. Press on any of the entries to invoke the corresponding Quick Select command. If the selected Quick Select command is not defined in the AVR, no action will be taken. Beginning with v4.5 of the plugin, this menu also supports saving the current audio settings of the AVR/Zone to the highlighted Quick Select definition.
 
 ## Known Limitations
 There are a few known limitations in using the native applications and the DenonAvpControl plugin:
