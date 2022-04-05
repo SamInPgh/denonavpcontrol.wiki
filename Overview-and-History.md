@@ -124,3 +124,10 @@ V 4.4.1
 * Allow an optional TCP port to be specified in the plugin menu setting for the AVR IP address for use with older AVR's utilizing serial-to-network adapters.
 * Display an informational message when the plugin's AVR settings menu is selected while the player is turned off or not fully initialized.
 * Bug fixes.
+
+V 4.5
+* Add full support for Marantz AVR's by supporting the Smart Select command. For now, this is done by selecting 'Marantz AVR' in the 'AVP/AVR Type' plugin menu option. 
+* Add automatic AVR make/model detection via the 'SYMO' command. 
+* Extend the Quick Select audio settings menu to support updating any of the Quick Select definitions and not just the one being used by the current player. 
+* Display the AVR model, IP Address and Zone in the top level of the audio settings menu. 
+* Updated the plugin setup menu to indicate that both Denon and Marantz AVR's are supported.
