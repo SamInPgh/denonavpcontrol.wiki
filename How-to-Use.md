@@ -21,7 +21,7 @@ Optionally, if you have selected the setup menu option for the plugin to synch a
 * Note: If you are using the Android app Squeeze Ctrl to control the player and you want to use the 100% volume feature, you will have to make a change to that app's settings. Go to Preferences > Controls > Fixed Volume Send Command.
 
 ### Turning Off the Systems
-When you are done with the Squeezebox and the AVP/AVR, simply use your Squeezebox remote, client app, or the Squeezebox Server Web GUI to turn off the player. The AVP/AVR will automatically put the appropriate zone amplifier into Standby mode. Beginning with v4.2, the main zone amplifier will only be put into Standby mode if the current input source is the one associated with the player.
+When you are done with the Squeezebox and the AVP/AVR, simply use your Squeezebox remote, client app, or the Squeezebox Server Web GUI to turn off the player. The AVP/AVR will automatically put the appropriate zone amplifier into Standby mode if the current input source is the one associated with the player. This is to prevent the AVR from being powered off if you have switched the input to another source such as TV.
 # Operation With the Client Applications
 For advanced users experienced with the Squeezebox, the iOS [iPeng](http://penguinlovesmusic.de/) app and an iTouch device or, for Android users, the [Squeezer](https://github.com/kaaholst/android-squeezer) app, are highly recommended.  This section will describe how to use the [Denon AVP/AVR Control](https://github.com/aesculus/denonavpcontrol) plugin with these applications.
 ## Turning On and Off the Systems
@@ -31,7 +31,7 @@ For iPeng, simply select the player that the plugin is configured for and press 
 
 Note that if your player is off and you press the Play (>) icon, the plugin will automatically turn on the AVP/AVR.  Because of the delay in turning the unit on, the early part of the track will not be heard if you are running a plugin version prior to v4.3.2.
 
-In iPeng, to turn the system off just select the player icon. In Squeezer, select the menu item. It will become un-highlighted and the Denon AVP/AVR will automatically go into Standby mode.  
+In iPeng, to turn the system off just select the player icon. In Squeezer, select the menu item. It will become un-highlighted and the Denon AVP/AVR will automatically go into Standby mode if the input associated with the player is currently active.  
 
 ![](https://raw.githubusercontent.com/aesculus/denonavpcontrol/master/wiki/DenonAvpControlNowPlaying.jpg)
 ![](https://raw.githubusercontent.com/aesculus/denonavpcontrol/master/wiki/DenonAvpControlSqueezerMenu.jpg)
