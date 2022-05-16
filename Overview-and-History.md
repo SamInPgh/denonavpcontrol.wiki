@@ -89,7 +89,7 @@ V 4.1
 * Allow for on-the-fly switching between fixed and variable player output level
 
 V 4.2
-* Don't power off the AVP/AVR when player is turned off and the input source has been changed
+* Don't power off the AVP/AVR when player is turned off after the input source has been changed (main zone only)
 * Add channel volume slider controls to the client plugin menu for all zones
 * Add preamp volume slider to the client plugin menu for all zones when the player is in variable output mode (not fixed at 100%)
 * Reset AVP/AVR volume back to its initial value prior to dynamically switching from variable to fixed output mode
@@ -131,3 +131,12 @@ V 4.5
 * Extend the Quick Select audio settings menu to support updating any of the Quick Select definitions and not just the one being used by the current player. 
 * Display the AVR model, IP Address and Zone in the top level of the audio settings menu. 
 * Updated the plugin setup menu to indicate that both Denon and Marantz AVR's are supported.
+
+V 4.5.1
+* Refresh the channel level menu entries from the AVR after each Quick Select
+* Extend the feature added in V4.2 that prevents the AVR from being powered off when the input source has been changed to also apply to secondary zones.
+* Add a timeout counter and abort the current player function after the plugin has received ten (10) consecutive timeouts from the AVR.
+* Refresh the Channel Level Update menu after each slider control update to keep the labels current.
+* Refresh the Quick Select menu after the Quick Select Update function has been performed so that the current QS is still selected.
+* Display the current Surround Mode at the top of the Channel Level Update menu and only display slider controls for channels that are active for that mode.
+* Bug fixes.
