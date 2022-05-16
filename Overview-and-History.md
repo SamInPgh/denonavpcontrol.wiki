@@ -133,10 +133,10 @@ V 4.5
 * Updated the plugin setup menu to indicate that both Denon and Marantz AVR's are supported.
 
 V 4.5.1
-* Refresh the channel level menu entries from the AVR after each Quick Select
+* Refresh the Channel Level Adjustment menu entries from the AVR after each Quick Select.
 * Extend the feature added in V4.2 that prevents the AVR from being powered off when the input source has been changed to also apply to secondary zones.
 * Add a timeout counter and abort the current player function after the plugin has received ten (10) consecutive timeouts from the AVR.
-* Refresh the Channel Level Update menu after each slider control update to keep the labels current.
+* Refresh the Channel Level Adjustment menu after each slider control update to keep the labels current.
 * Refresh the Quick Select menu after the Quick Select Update function has been performed so that the current QS is still selected.
-* Display the current Surround Mode at the top of the Channel Level Update menu and only display slider controls for channels that are active for that mode.
+* Display the current Surround Mode at the top of the Channel Level Adjustment menu and only display slider controls for channels that are active for that mode.
 * Bug fixes.
