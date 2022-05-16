@@ -45,9 +45,9 @@ In iPeng, simply move the slider on iPeng to the desired audio level and the plu
 ## Making Adjustments to the AVP/AVR Audio Settings
 With the iPeng and Squeezer applications, you can make changes to the audio settings on your AVP/AVR while playing music.  
 
-For iPeng, press and hold on the player that is connected to your receiver from the Players screen.  The Player Settings screen will appear with the DENON AVP/AVR Control menu item at the top. For Squeezer, select the DenonAvpAvrControl menu from the Settings menu.
-
-Select the DENON AVP/AVR Control menu item.  The DENON AVP/AVR Control Menu will appear.
+For iPeng, press and hold on the player that is connected to your receiver from the Players screen.  The Player Settings screen will appear with the **Denon/Marantz AVR Settings** menu item at the top. For Squeezer, the **Denon/Marantz AVR Settings** menu will be found under the Settings menu.
+After selecting the menu item, 
+the plugin menu will appear.
 
 Beginning with version 4.5 of the plugin, an informational bar is displayed at the top of the menu, showing the AVR model, IP Address, and zone being used by the current player.
 
@@ -55,9 +55,9 @@ Beginning with version 4.5 of the plugin, an informational bar is displayed at t
 
 * Note: The Dynamic Volume menu will only appear if you have the Dynamic Volume turned on in the Dynamic Equalizer menu.
 
-* Note: The DENON Avp/Avr Control menu will be blank if the player is not turned on or is not configured to use the plugin.
+* Note: The **Denon/Marantz AVR Settings** menu will be blank if the player is not turned on or is not configured to use the plugin.
 
-* Note: You will not see an option for the DENON Avp/Avr Control if you did not select the menu to be shown in the player's plugin menu. See the installation wiki.
+* Note: You will not see an option for the AVR settings menu if you did not select the menu to be shown in the player's plugin menu. See the installation wiki.
 
 ![](https://github.com/aesculus/denonavpcontrol/blob/master/wiki/DenonAvpControlPlayerSettings.jpg)
 ![](https://github.com/aesculus/denonavpcontrol/blob/master/wiki/DenonAvpControlSqueezerSettingsMenu.jpg)
