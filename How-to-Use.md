@@ -69,6 +69,15 @@ When you are done with the audio setting, simply select the arrow at the top of 
 ### [[https://github.com/aesculus/denonavpcontrol/blob/master/wiki/volume.png|width=50px]] Preamp Volume
 Use this option to adjust the receiver preamp level when running the player in variable output mode.
 
+### [[https://github.com/aesculus/denonavpcontrol/blob/master/wiki/channel.png|width=50px]] Channel Level Adjustment
+Use this option to adjust the channel levels in your receiver during playback via slider controls. For the main zone, the channels displayed are based on the 'Multichannel stereo configuration' dropdown selection in the plugin setup menu. For example, if '3.1' is selected, 4 sliders are shown -- Left Front, Center, Right Front, and Subwoofer. For secondary zones, which are limited to stereo mode, only 2 sliders are displayed.
+
+### [[https://github.com/aesculus/denonavpcontrol/blob/master/wiki/subwoofer.png|width=50px]] Quick Select
+Use this option to execute any of up to five Quick Select (Denon) or Smart Select (Marantz) commands configured for the AVR and zone. The last Quick Select that was invoked by the plugin (if any) on behalf of the active Squeezebox player will be highlighted. Those Quick Selects which are associated with an LMS player connected to the current AVR and zone are labeled with the name of that player. Press on any of the entries to invoke the corresponding Quick Select command. If the selected Quick Select command is not defined, no action will be taken. Beginning with v4.5 of the plugin, this menu also supports saving the current audio settings of the AVR/Zone to the highlighted Quick Select definition.
+
+### [[https://github.com/aesculus/denonavpcontrol/blob/master/wiki/select_source.png|width=50px]] Input Source Select
+Use this option to change the input source of the current AVR zone.  The active input source will be highlighted on the menu. Changing the source will also update the channel level menu to reflect the levels associated with the new source. Note that the source names displayed on the menu reflect customizations made by the user.
+
 ### [[https://github.com/aesculus/denonavpcontrol/blob/master/wiki/surround_modes.png|width=50px]] Surround Mode
 Use this option to select from the various surround modes in your receiver during playback. The menu will indicate which option has been selected.
 
@@ -89,12 +98,6 @@ Use this option to select from the various restorer modes in your receiver durin
 ### [[https://github.com/aesculus/denonavpcontrol/blob/master/wiki/sliders_sm.png|width=50px]] Reference Level Offset
 Use this option to set the audio reference level in your receiver during playback. The menu will indicate which option has been selected.
 Only available when Dynamic Equalizer is on.
-
-### [[https://github.com/aesculus/denonavpcontrol/blob/master/wiki/channel.png|width=50px]] Channel Level Adjustment
-Use this option to adjust the channel levels in your receiver during playback via slider controls. For the main zone, the channels displayed are based on the 'Multichannel stereo configuration' dropdown selection in the plugin setup menu. For example, if '3.1' is selected, 4 sliders are shown -- Left Front, Center, Right Front, and Subwoofer. For secondary zones, which are limited to stereo mode, only 2 sliders are displayed.
-
-### [[https://github.com/aesculus/denonavpcontrol/blob/master/wiki/subwoofer.png|width=50px]] Quick Select
-Use this option to execute any of up to five Quick Select (Denon) or Smart Select (Marantz) commands configured for the AVR and zone. The last Quick Select that was invoked by the plugin (if any) on behalf of the active Squeezebox player will be highlighted. Those Quick Selects which are associated with an LMS player connected to the current AVR and zone are labeled with the name of that player. Press on any of the entries to invoke the corresponding Quick Select command. If the selected Quick Select command is not defined in the AVR, no action will be taken. Beginning with v4.5 of the plugin, this menu also supports saving the current audio settings of the AVR/Zone to the highlighted Quick Select definition.
 
 ## Known Limitations
 There are a few known limitations in using the native applications and the DenonAvpControl plugin:
