@@ -140,3 +140,9 @@ V 4.5.1
 * Refresh the Quick Select menu after the Quick Select Update function has been performed so that the current QS is still selected.
 * Display the current Surround Mode at the top of the Channel Level Adjustment menu and only display slider controls for channels that are active for that mode.
 * Bug fixes.
+
+V 4.6
+* Add a Source Input Select submenu to the client plugin menu to allow the current AVR zone input to be changed dynamically.
+* Reorder the client menu items and group them by functionality.
+* Power off any player that is registering with the plugin for the first time in order to avoid any confusion as to its status.
+* Bug fixes.
