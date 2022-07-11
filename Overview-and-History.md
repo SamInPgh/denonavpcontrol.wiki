@@ -2,11 +2,11 @@ A [Logitech Media Server](http://www.mysqueezebox.com/download) plugin to contro
 SqueezeBox Classic, Receiver, Radio and Touch.
 
 # Introduction
-This Logitech Media Server plugin will turn on and off a networked Denon or Marantz amplifier/receiver when the Squeezebox is turned on/off or a song is played. The plugin will optionally set one of the Quick Select modes, and set the volume of the Squeezebox to match the amplifier volume. The user can set an optional on or off delay timer and set the maximum volume level they wish the amplifier to be set to when controlling the Squeezebox. The AVR's audio settings can also be modified during playback when using client applications such as iPeng (iOS) and Squeezer (Android).
+This Logitech Media Server plugin will turn on and off a networked Denon or Marantz amplifier/receiver when the Squeezebox is turned on/off or a song is played. The plugin will optionally set one of the Quick Select modes, and set the volume of the Squeezebox to match the amplifier volume. The user can set an optional on or off delay timer and set the maximum volume level they wish the amplifier to be set to when controlling the Squeezebox. The AVR's audio settings can also be modified during playback when using client applications such as iPeng (iOS), Squeezer (Android) and Material Skin (Web).
 
 The plugin uses the Denon/Marantz serial protocol over a wireless or wired network and therefore a network connection between the [Logitech Media Server](http://www.mysqueezebox.com/download) server and the AVR must be available. 
 
-The plugin has been tested with the Denon AVP-A1HD and various Denon and Marantz AVR's and the Squeezebox Receiver and Touch but it should work with any Denon/Marantz AVR that supports the Denon serial protocol over a network, and other Squeezebox's as well. The plugin has been tested with Apple iOS devices (Touch, iPhone and iPad) using the iPeng app, and with Android devices using the Squeezer, Squeeze Ctrl, and XSqueezeIt apps. It also works with the Squeezelite-X app under Windows 10 and, of course, with the web-based LMS client app and the [Material Skin](https://github.com/CDrummond/lms-material/wiki/Detailed-Information) client. It should also work with Logitech's smart phone controllers.
+The plugin has been tested with the Denon AVP-A1HD and various Denon and Marantz AVR's and with players like the Squeezebox Receiver and Touch as well as software players such as Squeezelite. It should work with any Denon/Marantz AVR that supports the Denon serial protocol over a network, and with other Squeezebox-compatible players as well. As far as client apps, the plugin has been tested with Apple iOS devices (Touch, iPhone and iPad) using iPeng, and with Android devices using the Squeezer, Squeeze Ctrl, and Material Skin Android wrapper. It also works with the Squeezelite-X app under Windows 10 and, of course, with the web-based LMS client app and the [Material Skin](https://github.com/CDrummond/lms-material/wiki/Detailed-Information) client. It should also work with Logitech's smart phone controllers.
 
 # Details
  The plugin supports the following features:
@@ -145,4 +145,14 @@ V 4.6
 * Add a Source Input Select submenu to the client plugin menu to allow the current AVR zone input to be changed dynamically.
 * Reorder the client menu items and group them by functionality.
 * Power off any player that is registering with the plugin for the first time in order to avoid any confusion as to its status.
+* Bug fixes.
+
+V 4.6.1
+* Add an AVR Power On/Off control to the Audio settings menu and allow the menu to be used even when the LMS player is turned off.
+* Make changes to support the Material Skin web app as a new menu client in collaboration with Craig Drummond, the MS developer.
+* Prevent SqueezePlay-based player clients such as the SB Touch from trying to handle the Audio Settings menu.
+* Customize menu functionality based on client app capability. For example, don't create slider control menus (Preamp and Channel levels) for Squeeze Ctrl, which can't handle them.
+* Smooth out volume changes by streamlining the calculations and fine-tuning the buffering of requests.
+* Restart playback from the beginning of the current song instead of the beginning of the playlist when powering on
+via a "Play" command.
 * Bug fixes.
