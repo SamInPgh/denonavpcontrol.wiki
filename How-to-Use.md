@@ -59,7 +59,7 @@ Beginning with version 4.5 of the plugin, an informational bar is displayed at t
 
 ![](https://github.com/aesculus/denonavpcontrol/blob/master/wiki/DenonAvpControlPlayerSettings.jpg)
 ![](https://github.com/aesculus/denonavpcontrol/blob/master/wiki/DenonAvpControlSqueezerSettingsMenu.jpg)
-![](https://github.com/aesculus/denonavpcontrol/blob/master/wiki/DenonAvpControlSqueezerAVRSettingsMenu.jpg)
+![](https://github.com/aesculus/denonavpcontrol/blob/master/wiki/Screenshot_2022-07-11-20-42-42.jpg)
 
 Pick a sub-menu and make changes to the audio settings as desired. The plugin will send these changes to the AVP/AVR for you.  You can see the changes to the audio settings by the checkmark that is to the right of the menu item description or, in the case of volume sliders, by the relative position of the slider control or the labels above them.
 
