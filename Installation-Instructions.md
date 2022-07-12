@@ -80,9 +80,7 @@ Note that when the SB player is first started, after about 5 seconds the plugin 
 * Note: If you are using the Material Skin client, you must make this change to support 100% output processing:  Settings->Server->Material Skin->Fixed volume players => 'Display standard volume control'.
 
 ## Enable Audio Settings Menus 
-If you wish to be able to change various audio settings such as surround mode, room equalizer, dynamic equalizer, restorer, dynamic volume, and channel volume on the AVP/AVR during playback, select this checkbox.  An additional Denon AVP/AVR Control menu* will appear in the player menu (iPeng) or in the Settings menu (Squeezer).
-
-* Note: Due to the nature of how the plugin's menu is supported on each of the app platforms, you will actually see two DenonAvpControl menus on the Settings menu of a controlled Squeezebox touch.
+If you wish to be able to change various AVR audio settings such as power, input source, quick select, surround mode, room equalizer, dynamic equalizer, restorer, dynamic volume, and channel volume on the AVP/AVR during playback, select this checkbox.  An additional "Denon/Marantz AVR Settings" menu will appear in the player menu (iPeng), the Settings menu (Squeezer), or the Player settings menu (Material Skin).
 
 ## AVP/AVR Type
 Use this checkbox to indicate which type of AVP/AVR is being controlled by this player. Some of the Telnet and menu commands differ depending on the make and model, and you may lose certain features if you select this inappropriately. The default is "Denon AVR".
