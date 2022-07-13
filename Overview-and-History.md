@@ -149,9 +149,9 @@ V 4.6
 
 V 4.6.1
 * Add an AVR Power On/Off control to the Audio settings menu and allow the menu to be used even when the LMS player is turned off.
-* Make changes to support the Material Skin web app as a new menu client in collaboration with Craig Drummond, the MS developer.
-* Prevent SqueezePlay-based player clients such as the SB Touch from trying to handle the Audio Settings menu.
-* Customize menu functionality based on client app capability. For example, don't create slider control menus (Preamp and Channel levels) for Squeeze Ctrl, which can't handle them.
+* Make changes to support the Material Skin web app as a new menu client in collaboration with the app developer.
+* Prevent SqueezePlay-based player clients such as the SB Touch from displaying the Audio Settings menu.
+* Customize menu functionality based on client app capability. For example, don't create slider control menus (Preamp and Channel levels) for Squeeze Ctrl, which doesn't support them.
 * Smooth out volume changes by streamlining the calculations and fine-tuning the buffering of requests.
 * Restart playback from the beginning of the current song instead of the beginning of the playlist when powering on
 via a "Play" command.
