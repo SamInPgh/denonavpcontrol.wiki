@@ -1,12 +1,12 @@
-A [Logitech Media Server](http://www.mysqueezebox.com/download) plugin to control a networked Denon or Marantz AVP/AVR from the [Logitech Media Server](http://www.mysqueezebox.com/download) and 
-SqueezeBox Classic, Receiver, Radio and Touch.
+A [Logitech Media Server](http://www.mysqueezebox.com/download) plugin to control a networked Denon or Marantz AVP/AVR from the [Logitech Media Server](http://www.mysqueezebox.com/download) from a 
+SqueezeBox Classic, Receiver, Radio and Touch, as well as from software-based players such as Squeezelite.
 
 # Introduction
-This Logitech Media Server plugin will turn on and off a networked Denon or Marantz amplifier/receiver when the Squeezebox is turned on/off or a song is played. The plugin will optionally set one of the Quick Select modes, and set the volume of the Squeezebox to match the amplifier volume. The user can set an optional on or off delay timer and set the maximum volume level they wish the amplifier to be set to when controlling the Squeezebox. The AVR's audio settings can also be modified during playback when using client applications such as iPeng (iOS), Squeezer (Android) and Material Skin (Web).
+This Logitech Media Server plugin will turn on and off a networked Denon or Marantz amplifier/receiver when a connected SB player is turned on/off or a song is played. The plugin will optionally set one of the Quick Select modes or Input Sources, and set the volume of the player to match the amplifier volume. The user can set an optional delay timer and set the maximum volume level they wish the amplifier to be set to when controlling the SB player. The AVR's audio settings can also be modified during playback when using client applications such as iPeng (iOS), Squeezer (Android) and Material Skin (Web).
 
 The plugin uses the Denon/Marantz serial protocol over a wireless or wired network and therefore a network connection between the [Logitech Media Server](http://www.mysqueezebox.com/download) server and the AVR must be available. 
 
-The plugin has been tested with the Denon AVP-A1HD and various Denon and Marantz AVR's and with players like the Squeezebox Receiver and Touch as well as software players such as Squeezelite. It should work with any Denon/Marantz AVR that supports the Denon serial protocol over a network, and with other Squeezebox-compatible players as well. As far as client apps, the plugin has been tested with Apple iOS devices (Touch, iPhone and iPad) using iPeng, and with Android devices using the Squeezer, Squeeze Ctrl, and Material Skin Android wrapper. It also works with the Squeezelite-X app under Windows 10 and, of course, with the web-based LMS client app and the [Material Skin](https://github.com/CDrummond/lms-material/wiki/Detailed-Information) client. It should also work with Logitech's smart phone controllers.
+The plugin has been tested with the Denon AVP-A1HD and various Denon and Marantz AVR's and with players like the Squeezebox Receiver and Touch as well as software players such as Squeezelite. It should work with any Denon/Marantz AVR that supports the Denon serial protocol over a network, and with other Squeezebox-compatible players as well. As far as client apps, the plugin has been tested with Apple iOS devices (Touch, iPhone and iPad) using iPeng, and with Android devices using the Squeezer, Squeeze Ctrl, and Material Skin Android wrapper. It also works with the Squeezelite-X app under Windows and, of course, with the web-based LMS client app and the [Material Skin](https://github.com/CDrummond/lms-material/wiki/Detailed-Information) client. It should also work with Logitech's smart phone controllers.
 
 # Details
  The plugin supports the following features:
@@ -156,3 +156,15 @@ V 4.6.1
 * Restart playback from the beginning of the current song instead of the beginning of the playlist when powering on
 via a "Play" command.
 * Bug fixes.
+
+V4.6.2
+* Improve the logic for powering on the AVR automatically during initialization after hitting "play" while the player					  is turned off. 
+* Fix a possible Windows blocking socket read problem during startup.
+* Smooth out the volume changes (~20 per second) coming from apps such as Squeezer without sudden jumps by implementing a smart throttling mechanism.
+*  Various other optimizations and bug fixes.
+
+V4.6.3
+* Filter out callback notifications from players that are synced with ours but not using the plugin.
+* Add the ability to specify an Input Source instead of a Quick/Smart Select in the setup menu for users whose AVR's lack the Quick Select feature or who just prefer that method.
+* Fix another Windows blocking socket read problem in the plugin by reading the entire channel volume table into one 1024-byte input buffer. 
+* Changed all socket read					  requests to the AVR from read() to recv() for Windows to hopefully eliminate any future blocking problems.
