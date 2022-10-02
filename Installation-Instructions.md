@@ -40,17 +40,11 @@ You must enter the IP address (less the "http://") of your AVP/AVR (for example 
 
 Note: Beginning with v4.4.1, an optional port number can also be specified as part of the AVR's IP address, e.g. "127.0.0.1:pppp". If not specified, the port defaults to "23", the standard Telnet port. This feature is meant to allow the use of a serial-to-network bridge with older AVR's having only a serial port. In that case, the port number configured in the bridge would be specified, with the traffic being forwarded to the AVR's serial port.
 
-## Delay to Turn AVP/AVR On
-Enter the number of seconds you want to wait for after the Squeezebox is turned on before the AVP/AVR is activated.  If you change the state (i.e. turn it off) within this period, the plugin will not send the command to the amplifier and it will be essentially cancelled.  The default is zero seconds.
+## Delay to set the Input Select Option
+Enter the number of seconds that you want the plugin to wait after powering on the AVP/AVR before invoking the Quick Select or Input Source selection. The default is two seconds.
 
-## Delay to put AVP/AVR in Standby
-Enter the number of seconds you want to wait for after the Squeezebox is turned off before the AVP/AVR is put into standby.  If you change the state (ie turn it on) within this period, the plugin will not send the command to the amplifier and it will be essentially cancelled.  The default is zero seconds.
-
-## Delay for Quick Select
-Enter the number of seconds that you want the plugin to wait after powering on the AVP/AVR if a Quick Select has been chosen. The default is one second.
-
-## Quick Select Option
-Select which Quick Select option you would like the AVP to switch to when turning on the Squeezebox from the pull-down.  Choosing *Disabled* means the plugin will ignore this feature.  Note you must have preconfigured your AVR for the selected Quick Select (Denon) or Smart Select (Marantz) option for this to be effective.  After a minimum of two seconds from a Power On command the plugin will request the AVR to select one of up to five Quick Select options, if configured, and if supported by your AVR. Prior to V4.0, Quick Select was only supported for the main zone. All zones are supported in V4.0 and later.
+## Input Select Option
+Select from the pulldown which Quick/Smart Select option or AVR Input Source you would like to invoke when turning on the Squeezebox player. Selecting *AVP/AVR Input Source* displays an additional text field to enter the "friendly" name of the source input as defined in the AVR. Note you must have preconfigured your AVR for the selected Quick Select (Denon), Smart Select (Marantz) or Source Input for this to be effective. Source Input names are case sensitive. After a minimum of two seconds from a Power On command the plugin will request the AVR to select the specfied Quick/Smart Select or Source Input options, if configured. This option is available for all AVR zones.
 
 ## Zone Option
 Select the AVR zone you wish the plugin to control.  You may choose between Main, Zone 2, Zone 3, and Zone 4, depending on your AVP/AVR's capabilities.  The plugin will default to Main. 
