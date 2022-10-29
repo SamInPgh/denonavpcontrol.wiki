@@ -168,3 +168,8 @@ V4.6.3
 * Add the ability to specify an Input Source instead of a Quick/Smart Select in the setup menu for users whose AVR's lack the Quick Select feature or who just prefer that method.
 * Fix another Windows blocking socket read problem in the plugin by reading the entire channel volume table into one 1024-byte input buffer. 
 * Changed all socket read					  requests to the AVR from read() to recv() for Windows to hopefully eliminate any future blocking problems.
+
+V4.7
+* Add support for controlling the power and volume of zones other than the "primary" one specified in the plugin setup menu by switching between them in the Audio settings menu.
+* Fix a timing problem in the volume control logic that could result in a socket read error loop.
+* Various other improvements and bug fixes.
