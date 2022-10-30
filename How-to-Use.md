@@ -8,7 +8,7 @@ Once the client app is installed, the plugin is straightforward to use and, in m
 ## Normal Operation
 Once the plugin has been installed and configured, it is very easy to use.  Make sure your AVP/AVR is in Standby mode and connected to the network (wired or wirelessly).  
 ### Turning On the Systems
-To turn on the AVP/AVR, simply turn on your player either by using the Squeezebox remote, a client app, or the web GUI.  You may also optionally press the play button if there is currently a track in your playlist.  This will cause the Squeezebox to turn on and play the track.  This in turn will turn on the AVP/AVR.  If you have set up one of the Quick Select options (highly recommended) the plugin will set your AVP/AVR to the correct input and to all your desired audio settings.
+To turn on the AVP/AVR, simply turn on your player either by using the Squeezebox remote, a client app, or the web GUI.  You may also optionally press the play button if there is currently a track in your playlist.  This will cause the Squeezebox to turn on and play the track which, in turn, will turn on the AVP/AVR.  If you have set up one of the Quick Select options (highly recommended) the plugin will set your AVP/AVR to the correct input and to all your desired audio settings.
 ### Playing a Track
 To play a track, simply use your Squeezebox remote or the [Logitech Media Server](http://www.mysqueezebox.com/download) Web GUI as you would normally.  There is no change to this process while using the plugin.  Pausing a track will not affect your AVP/AVR and it will remain connected and on.
 ### Changing the Volume
@@ -34,6 +34,7 @@ Note that if your player is off and you press the Play (>) icon, the plugin will
 In iPeng, to turn the system off just select the player icon. In Squeezer, select the menu item. It will become un-highlighted and the Denon AVP/AVR will automatically go into Standby mode if the input associated with the player is currently active. In Material Skin, press the power toggle icon next to the player name.
 
 ![](https://raw.githubusercontent.com/aesculus/denonavpcontrol/master/wiki/DenonAvpControlNowPlaying.jpg)
+
 ![](https://raw.githubusercontent.com/aesculus/denonavpcontrol/master/wiki/DenonAvpControlSqueezerMenu.jpg)
 
 
@@ -58,7 +59,11 @@ An informational bar is displayed at the top of the menu, showing the AVR model,
 * Note: You will not see an option for the AVR settings menu if you did not select the menu to be shown in the player's plugin menu. See the installation wiki.
 
 ![](https://github.com/aesculus/denonavpcontrol/blob/master/wiki/DenonAvpControlPlayerSettings.jpg)
+
 ![](https://github.com/aesculus/denonavpcontrol/blob/master/wiki/DenonAvpControlSqueezerSettingsMenu.jpg)
+
+![](https://github.com/aesculus/denonavpcontrol/blob/master/wiki/Screenshot_2022-10-30-00-32-43.jpg)
+
 ![](https://github.com/aesculus/denonavpcontrol/blob/master/wiki/Screenshot_2022-07-11-20-42-42.jpg)
 
 Pick a sub-menu and make changes to the audio settings as desired. The plugin will send these changes to the AVP/AVR for you.  You can see the changes to the audio settings by the checkmark that is to the right of the menu item description or, in the case of volume sliders, by the relative position of the slider control or the labels above them.
