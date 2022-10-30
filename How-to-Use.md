@@ -21,7 +21,7 @@ Optionally, if you have selected the setup menu option for the plugin to synch a
 * Note: If you are using the Android app Squeeze Ctrl to control the player and you want to use the 100% volume feature, you will have to make a change to that app's settings. Go to Preferences > Controls > Fixed Volume Send Command.
 
 ### Turning Off the Systems
-When you are done with the Squeezebox and the AVP/AVR, simply use your Squeezebox remote, client app, or the Squeezebox Server Web GUI to turn off the player. The AVP/AVR will automatically put the appropriate zone amplifier into Standby mode if the current input source is the one associated with the player. This is to prevent the AVR from being powered off if you have switched the input to another source such as TV.
+When you are done with the Squeezebox and the AVP/AVR, simply use your Squeezebox remote, client app, or the Squeezebox Server Web GUI to turn off the player. The AVP/AVR will automatically put the primary zone amplifier into Standby mode if the current input source is the one associated with the SB player. This is to prevent the AVR from being powered off if you have switched the input to another source such as TV. Additionally, if the Multi-zone feature has been selected in the setup menu, all other AVR zones currently in use by the plugin will also be powered off.
 # Operation With the Client Applications
 For advanced users experienced with the Squeezebox, the iOS [iPeng](http://penguinlovesmusic.de/) app and an iTouch device or, for Android users, the [Squeezer](https://github.com/kaaholst/android-squeezer) app or, for web users, the Material Skin plugin client are highly recommended.  This section will describe how to use the [Denon AVP/AVR Control](https://github.com/aesculus/denonavpcontrol) plugin with these applications.
 ## Turning On and Off the Systems
@@ -43,11 +43,11 @@ For all client applications, the easiest way to adjust the volume when the app i
 In iPeng, simply move the slider on iPeng to the desired audio level and the plugin will calculate the necessary volume on the AVP/AVR and set it accordingly.  Volume changes will work in either the individual volume control of a device or when grouped (synched with other players).
 
 ## Making Adjustments to the AVP/AVR Audio Settings
-With the iPeng, Squeezer and Material Skin clients, you can make changes to the audio settings on your AVP/AVR while playing music.  
+With the iPeng, Squeezer, Squeeze Ctrl and Material Skin clients, you can make changes to the audio settings on your AVP/AVR while playing music.  
 
 For iPeng, press and hold on the player that is connected to your receiver from the Players screen.  The Player Settings screen will appear with the **Denon/Marantz AVR Settings** menu item at the top. For Squeezer and Squeeze Ctrl, it will be found under the Settings menu. For Material Skin (v2.10 and later), it is found under the Player settings menu. After selecting the menu item, the plugin menu will appear.
 
-Beginning with version 4.5 of the plugin, an informational bar is displayed at the top of the menu, showing the AVR model and zone being used by the player. Beginning with version 4.6.1, this bar also shows the AVR's current power status and contains a power toggle switch icon, allowing the user to turn the AVR on and off independent of the power status of the LMS player. When the AVR status is "ON", the remainder of the submenus listed below are available. When it is "OFF" or "INIT" (indicating that the AVR is currently initializing), the other submenus are hidden.
+An informational bar is displayed at the top of the menu, showing the AVR model, the primary zone being used by the player, and the zone's current power status. It also contains a power toggle switch icon, allowing the user to turn the AVR zone on and off independent of the power status of the LMS player. When the AVR status is "ON", the remainder of the submenus listed below are available. When it is "OFF" or "INIT" (indicating that the AVR is currently initializing), the other submenus are hidden.
 
 * Note: The Preamp Volume menu will only appear when running the player in variable output mode (not fixed at 100%).
 
@@ -62,6 +62,9 @@ Beginning with version 4.5 of the plugin, an informational bar is displayed at t
 ![](https://github.com/aesculus/denonavpcontrol/blob/master/wiki/Screenshot_2022-07-11-20-42-42.jpg)
 
 Pick a sub-menu and make changes to the audio settings as desired. The plugin will send these changes to the AVP/AVR for you.  You can see the changes to the audio settings by the checkmark that is to the right of the menu item description or, in the case of volume sliders, by the relative position of the slider control or the labels above them.
+
+### [[https://github.com/aesculus/denonavpcontrol/blob/master/wiki/zone_select.png|width=50px]] Zone Select
+Use this option to switch plugin control between zones of the AVR. This menu will only be displayed if the Multi-zone feature was selected in the setup menu and the player is not running in variable output mode. If the selected zone is not currently on, it will be powered on and its input changed to the one associated with the primary zone specified in the setup menu. The volume will be set to the value saved in the AVR's "Power on volume" for that zone. Until another zone is selected, all volume and muting requests from the player client will be directed to that zone. The current zone's power can be turned off by toggling the power on/off menu item. All zones in use will also be powered off when the SB player is turned off.
 
 ### [[https://github.com/aesculus/denonavpcontrol/blob/master/wiki/volume.png|width=50px]] Preamp Volume
 Use this option to adjust the receiver preamp level when running the player in variable output mode.
