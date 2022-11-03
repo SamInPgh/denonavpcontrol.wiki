@@ -58,12 +58,13 @@ An informational bar is displayed at the top of the menu, showing the AVR model,
 
 * Note: You will not see an option for the AVR settings menu if you did not select the menu to be shown in the player's plugin menu. See the installation wiki.
 
+## iPeng
 ![](https://github.com/aesculus/denonavpcontrol/blob/master/wiki/DenonAvpControlPlayerSettings.jpg)
 
-![](https://github.com/aesculus/denonavpcontrol/blob/master/wiki/DenonAvpControlSqueezerSettingsMenu.jpg)
-
+## Material Skin
 ![](https://github.com/aesculus/denonavpcontrol/blob/master/wiki/Screenshot_2022-10-30-00-32-43.jpg)
 
+## Squeezer
 ![](https://github.com/aesculus/denonavpcontrol/blob/master/wiki/Screenshot_2022-07-11-20-42-42.jpg)
 
 Pick a sub-menu and make changes to the audio settings as desired. The plugin will send these changes to the AVP/AVR for you.  You can see the changes to the audio settings by the checkmark that is to the right of the menu item description or, in the case of volume sliders, by the relative position of the slider control or the labels above them.
@@ -98,14 +99,13 @@ Use this option to toggle the various dynamic volume modes in your AVP during pl
 Only available when Dynamic Equalizer is set to volume mode.
 
 ### [[https://github.com/aesculus/denonavpcontrol/blob/master/wiki/restorer.png|width=50px]] Audio Restorer
-Use this option to select from the various restorer modes in your receiver during playback. The menu will indicate which option has been selected.
+Use this option to select from the various audio restorer (M-DAX for Marantz AVR's) modes during playback. The menu will indicate which option has been selected.
 
 ### [[https://github.com/aesculus/denonavpcontrol/blob/master/wiki/sliders_sm.png|width=50px]] Reference Level Offset
 Use this option to set the audio reference level in your receiver during playback. The menu will indicate which option has been selected.
 Only available when Dynamic Equalizer is on.
 
-## Known Limitations
-There are a few known limitations in using the native applications and the DenonAvpControl plugin:
+## Client app usage notes
 
-* The current versions of Squeezer, Squeeze Ctrl, iPeng (v1.2.5 or later) and Material Skin will support fixed (100%) volume and the ability to control the volume via the plugin.  You should set the player to 100% fixed output if you wish the plugin to control the volume and, for the SB Touch, patch the volume at 100% (do not use the menu to set 100% volume).  Version 1.2.5 or later of iPeng is required if you wish to use the player volume set to 100%.
+* The current versions of Squeezer, Squeeze Ctrl, iPeng and Material Skin will support fixed (100%) volume and the ability to control the volume via the plugin.  You should set the player to 100% fixed output if you wish the plugin to control the volume and, for the SB Touch, patch the volume at 100% (do not use the menu to set 100% volume).
 * There can be a short delay for the Audio settings menu to be displayed after the AVR is initially turned on, while the various settings are retrieved to populate it.
