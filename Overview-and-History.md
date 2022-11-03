@@ -173,3 +173,8 @@ V4.7
 * Add support for controlling the power and volume of zones other than the "primary" one specified in the plugin setup menu by switching between them in the Audio settings menu.
 * Fix a timing problem in the volume control logic that could result in a socket read error loop.
 * Various other improvements and bug fixes.
+
+V4.7.1
+* Fix a critical timing window problem in the "Power off" logic that could cause another socket read error loop.
+* Add support for the Marantz-specific M-DAX audio restorer mode in the Audio settings menu.
+* Attempt to complete the menu population process even after one of the requests fails with 10 consecutive timeouts.
