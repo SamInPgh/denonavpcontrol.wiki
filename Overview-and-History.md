@@ -178,3 +178,14 @@ V4.7.1
 * Fix a critical timing window problem in the "Power off" logic that could cause another socket read error loop.
 * Add support for the Marantz-specific M-DAX audio restorer mode in the Audio settings menu.
 * Attempt to complete the menu population process even after one of the requests fails with 10 consecutive timeouts.
+
+V4.7.2
+* Fix another timing window that can cause multiple "power on" commands to be in effect simultaneously,					  resulting in a select() i/o error loop that can fill the file system and bring the LMS server down.
+* Add Audio settings					  menu support for the Orange/Open Squeeze clients.
+* Rewrite the logic that pauses and resumes playback during "power on"				processing to make it more reliable and compatible with a wider range of AVR's by using the Quick Start delay value to determine how long to wait before resuming playback. Also resume (un-pause) playback directly rather than jumping back to the beginning of the current track in order to maintain compatability with the LMS Audio setting that determines what action to take on player power on/off. 
+* Allow the AVR to still be controlled by the Audio Settings menu after the	player is turned off and the AVR left on due to the input having being changed, extending the functionality of the plugin menu as an AVR remote control outside of LMS. 
+* Clean up a few things in the debug log.
+
+V4.7.3
+* Fix a bug that prevented LMS player setting changes from being saved in Material Skin.
+* Minor housekeeping changes.
