@@ -189,3 +189,6 @@ V4.7.2
 V4.7.3
 * Fix a bug that prevented LMS player setting changes from being saved in Material Skin.
 * Minor housekeeping changes.
+
+V4.7.4
+* Make timeout value for AVR source changes context dependent (2 secs from audio menu, .25 secs at power on)
