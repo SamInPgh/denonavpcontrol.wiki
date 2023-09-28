@@ -194,4 +194,4 @@ V4.7.4
 * Make timeout value for AVR source changes context dependent (2 secs from audio menu, .25 secs at power on).
 
 V4.7.5
-* Fix a possible loop condition that could occur during AVR power on processing.
+* Fix a possible loop condition that could occur during AVR "power on" processing.
