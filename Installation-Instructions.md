@@ -1,11 +1,11 @@
-This page describes how to install and configure the [Denon AVP/AVR Control](https://github.com/aesculus/denonavpcontrol) plugin for the Lyrion Music Server.
+This page describes how to install and configure the [Denon AVP/AVR Control](https://github.com/aesculus/denonavpcontrol) plugin for the [Lyrion Music Server](https://lyrion.org).
 # Setting Up the Player
-This plugin assumes that each of the players you want to use with it is connected to a Denon or Marantz  AVP/AVR via a connection to one of the AVR's inputs, and you have confirmed that audio can be heard from the player through the AVR to your speakers.
+This plugin assumes that each of the players you want to use with it is connected to a Denon or Marantz  AVR via a connection to one of the AVR's inputs, and you have confirmed that audio can be heard from the player through the AVR to your speakers.
 
-# Configuring the AVP/AVR
-To configure the AVP/AVR to work with the plugin you must:
+# Configuring the AVR
+To configure the AVR to work with the plugin you must:
 
-  * Set a fixed IP Address for the AVP/AVR in your network
+  * Set a fixed IP Address for the AVR in your network
   * Turn 'Standby Mode Power Saving' to OFF
   * Have your AVR in Standby mode and not Off
 
@@ -21,7 +21,7 @@ See the [Lyrion Music Server](https://lyrion.org/plugins/) website for more info
 # Configuring the Plugin
 The [Denon AVP/AVR Control](https://github.com/aesculus/denonavpcontrol) plugin is completely configured from the Lyrion Music Server Web GUI. There is nothing to be done on the player itself. All the settings are performed via the server web application.
 
-Once the plugin is installed and the Lyrion Music Server has been restarted, you can configure the plugin for each of your players. Note that you can have as many instances of the plugin as you have players. The settings and control of each instance are specific to a particular player.  It is strongly suggested that you do not have more than one Lyrion player control a given AVP/AVR zone.  You could, however, have multiple Denon amplifiers/zones in your system, each controlled separately by a different player and corresponding [Denon AVP/AVR Control](https://github.com/aesculus/denonavpcontrol) plugin instance. Also, beginning with v4.7 of the plugin, each zone of an AVR can be individually controlled and fed by one player via the *Denon/Marantz AVR Settings* menu of the client app. The *AVR Settings* menu options, aside from the power toggle, zone select, preamp and channel levels, quick select and input select controls, are only valid for the Main zone of the AVR.
+Once the plugin is installed and the Lyrion Music Server has been restarted, you can configure the plugin for each of your players. Note that you can have as many instances of the plugin as you have players. The settings and control of each instance are specific to a particular player. It is strongly suggested that you do not have more than one Lyrion player control a given AVR zone. You could, however, have multiple Denon/Marantz amplifiers/zones in your system, each controlled separately by a different player and corresponding [Denon AVP/AVR Control](https://github.com/aesculus/denonavpcontrol) plugin instance. Also, beginning with v4.7 of the plugin, each zone of an AVR can be individually controlled and fed by one player via the *Denon/Marantz AVR Settings* menu of the client app. The *AVR Settings* menu options, aside from the power toggle, zone select, preamp and channel levels, quick select and input select controls, are only valid for the Main zone of the AVR.
 
 To configure the plugin:
 
@@ -50,18 +50,18 @@ Select the primary AVR zone you wish the plugin to control.  You may choose betw
 ## Multichannel stereo configuration
 This setting is used by the client plugin audio control menu to determine which channels to display in the *Channel Level Adjustment* menu.  Select the speaker configuration corresponding most closely to that of the AVR zone being controlled by the player. Use the default of *3.1* for systems that do not include surround speakers. Otherwise, choose the appropriate option from the list. 
 
-* Note: All players controlling secondary AVP/AVR zones will ignore this setting and default to stereo mode.
+* Note: All players controlling secondary AVR zones will ignore this setting and default to stereo mode.
 
 ## Maximum volume of AVP/AVR
-Enter the maximum volume you want the plugin to adjust the AVR to when making volume adjustments. 100% volume at the LMS player will be limited to this value on the AVP/AVR. It is suggested that you limit the volume to no more than 70 (-10dB).  Volume adjustments to the player will vary from 0 (-80dB) on the AVR to whatever maximum setting you have chosen here.  What is displayed for the player's volume (0-100) will represent an approximate percentage of this value (subject to a slightly non-linear algorithm). For example if you set the *Maximum Volume of AVP/AVR* to 80 (0dB), a volume of 50 for the player volume would result in the AVR being set to about 40 (-40dB). 
+Enter the maximum volume you want the plugin to adjust the AVR to when making volume adjustments. 100% volume at the LMS player will be limited to this value on the AVR. It is suggested that you limit the volume to no more than 70 (-10dB).  Volume adjustments to the player will vary from 0 (-80dB) on the AVR to whatever maximum setting you have chosen here.  What is displayed for the player's volume (0-100) will represent an approximate percentage of this value (subject to a slightly non-linear algorithm). For example if you set the *Maximum Volume of AVP/AVR* to 80 (0dB), a volume of 50 for the player volume would result in the AVR being set to about 40 (-40dB). 
 
 ## Enable synching the volume?
-If you wish to have the AVR's volume adjust the Lyrion player's volume at each track change, enable this checkbox. This will allow volume changes made directly to the AVR to change the player's volume indicator. This option is only available for the Main zone in releases prior to V4.1. All zones are supported in V4.1 and above.  The default is not to synch the volume except as noted below. If you don't plan on adjusting the AVR volume independently of the LMS controls, this option will do nothing other than cause extra commands to be processed by the AVR and should be left unchecked.
+If you wish to have the AVR's volume adjust the Lyrion player's volume at each track change, enable this checkbox. This will allow volume changes made directly to the AVR to change the player's volume indicator. The default is to not sync the volume except as noted below. If you don't plan on adjusting the AVR volume independently of the LMS controls, this option will do nothing other than cause extra commands to be processed by the AVR and should be left unchecked.
 
 ### Additional Comments on Volume Settings
-Note that when the player is first started, after about 5 seconds the plugin will match the Squeezebox volume to reflect what is currently set on the AVR. The AVR will not have its volume changed until you adjust it via the player controls. It is suggested that you set the *Volume Control* option of the player's Audio Settings to *Output level is fixed at 100%*. This will cause all LMS volume changes to be made directly by the AVR, preventing the player from altering the audio signal in its firmware/software and resulting in a purer ("bit perfect") digital signal to the AVR.
+Note that when the player is first started, after about 5 seconds the plugin will match the Squeezebox volume to reflect what is currently set on the AVR. The AVR will not have its volume changed until you adjust it via the player controls. It is suggested that you set the *Volume Control* option of the player's Audio Settings to *Output level is fixed at 100%*. This will cause all LMS volume changes to be made directly to the AVR, preventing the player from altering the audio signal in its firmware/software and resulting in a purer ("bit perfect") digital signal to the AVR.
 
-* Note: If you choose not to set your player to output 100% volume or you are connecting your player to the AVR via the analog outputs, this plugin will not send any volume changes to the AVR. Volume will be controlled at the Squeezebox player and result in an attenuated signal being sent to the AVR. It will be up to you to set a reasonable volume on your amplifier to match the desired maximum output of your player. This value can be set initially via the AVR's Quick Select definition and subsequently modified using the *Preamp Volume* menu in the client plugin menu or the AVR's remote.
+* Note: If you choose not to set your player to output 100% volume or you are connecting your player to the AVR via the analog outputs, this plugin will not send any volume changes to the AVR. Volume will be controlled by the Lyrion player itself and result in an attenuated signal being sent to the AVR. It will be up to you to set a reasonable volume on your amplifier to match the desired maximum output of your player. This value can be set initially via the AVR's Quick Select definition and subsequently modified using the *Preamp Volume* menu in the client plugin menu or using the AVR's remote.
 
 * Note: The plugin checks the status of the 100% Volume setting during the power on process and is also notified when the status is changed via LMS. It is advised that you make any change to this setting with the player at a low volume level in order to ensure you don't over-drive your speakers.
 
