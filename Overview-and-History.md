@@ -1,4 +1,4 @@
-A [Lyrion Music Server](https://lyrion.org) plugin to control a networked Denon or Marantz AVR (Audio/Video Receiver) from from any SqueezeBox Classic, Receiver, Radio or Touch, as well as from software-based players such as Squeezelite.
+A [Lyrion Music Server](https://lyrion.org) plugin to control a networked Denon or Marantz AVR (Audio/Video Receiver) from any SqueezeBox Classic, Receiver, Radio or Touch, as well as from software-based players such as Squeezelite.
 
 # Introduction
 This plugin will turn on and off a networked Denon or Marantz AVR when a connected player is turned on/off or a song is played. The plugin will optionally set one of the Quick Select modes or Input Sources, and set the volume of the player to match the AVR volume. The user can specify an optional delay timer and set the maximum volume level they wish the AVR to be set to when controlling the player. The AVR's audio settings can also be modified during playback when using client applications such as iPeng (iOS), Squeezer (Android) and Material Skin (Web/Android/iOS).
