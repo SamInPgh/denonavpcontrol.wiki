@@ -1,32 +1,31 @@
-A [Logitech Media Server](http://www.mysqueezebox.com/download) plugin to control a networked Denon or Marantz AVP/AVR from the [Logitech Media Server](http://www.mysqueezebox.com/download) from a 
-SqueezeBox Classic, Receiver, Radio and Touch, as well as from software-based players such as Squeezelite.
+A [Lyrion Music Server](https://lyrion.org) plugin to control a networked Denon or Marantz AVR from from any SqueezeBox Classic, Receiver, Radio or Touch, as well as from software-based players such as Squeezelite.
 
 # Introduction
-This Logitech Media Server plugin will turn on and off a networked Denon or Marantz amplifier/receiver when a connected SB player is turned on/off or a song is played. The plugin will optionally set one of the Quick Select modes or Input Sources, and set the volume of the player to match the amplifier volume. The user can set an optional delay timer and set the maximum volume level they wish the amplifier to be set to when controlling the SB player. The AVR's audio settings can also be modified during playback when using client applications such as iPeng (iOS), Squeezer (Android) and Material Skin (Web).
+This Lyrion Music Server plugin will turn on and off a networked Denon or Marantz amplifier/receiver when a connected player is turned on/off or a song is played. The plugin will optionally set one of the Quick Select modes or Input Sources, and set the volume of the player to match the amplifier volume. The user can specify an optional delay timer and set the maximum volume level they wish the amplifier to be set to when controlling the player. The AVR's audio settings can also be modified during playback when using client applications such as iPeng (iOS), Squeezer (Android) and Material Skin (Web/Android/iOS).
 
-The plugin uses the Denon/Marantz serial protocol over a wireless or wired network and therefore a network connection between the [Logitech Media Server](http://www.mysqueezebox.com/download) server and the AVR must be available. 
+The plugin uses the Denon/Marantz serial protocol over a wireless or wired network and therefore a network connection between the [Lyrion Music Server](https://lyrion.org) and the AVR must be available. 
 
-The plugin has been tested with the Denon AVP-A1HD and various Denon and Marantz AVR's and with players like the Squeezebox Receiver and Touch as well as software players such as Squeezelite. It should work with any Denon/Marantz AVR that supports the Denon serial protocol over a network, and with other Squeezebox-compatible players as well. As far as client apps, the plugin has been tested with Apple iOS devices (Touch, iPhone and iPad) using iPeng, and with Android devices using the Squeezer, Squeeze Ctrl, and Material Skin Android wrapper. It also works with the Squeezelite-X app under Windows and, of course, with the web-based LMS client app and the [Material Skin](https://github.com/CDrummond/lms-material/wiki/Detailed-Information) client. It should also work with Logitech's smart phone controllers.
-
+The plugin has been tested with many Denon and Marantz AVR's and with players like the Squeezebox Receiver and Touch as well as software players such as Squeezelite. It should work with any Denon/Marantz AVR that supports the Denon serial protocol over a network, and with other Squeezebox-compatible players as well. As far as client apps, the plugin has been tested with Apple iOS devices (Touch, iPhone and iPad) using iPeng, and Android devices using Squeezer and the Material Skin Android wrapper. It also works with the Squeezelite-X app under Windows and, of course, with the web-based LMS client app and the [Material Skin](https://github.com/CDrummond/lms-material/wiki/Detailed-Information) client.
+ 
 # Details
  The plugin supports the following features:
 
 V 1.0
-  * Turns the Denon amplifier on when the user turns on a Squeezebox or plays a song
-  * Puts the Denon amplifier in standby when the user turns the Squeezebox off
-  * Changes the volume of the Denon amplifier when the user changes the Squeezebox volume
-  * Sets the Squeezebox volume to the default setting of the Denon amplifier when turned on
+  * Turns the Denon amplifier on when the user turns on a player or plays a song
+  * Puts the Denon amplifier in standby when the user turns the player off
+  * Changes the volume of the Denon amplifier when the user changes the player volume
+  * Adjusts the player volume to the default setting of the Denon amplifier when turned on
   * Optionally sets one of the three Denon Quick Select modes when turned on
-  * The user specifies the maximum volume the amplifier can be set to
+  * The user specifies the maximum volume the AVR can be set to
   * The user can pick an optional on and/or off delay timer
-  * The plugin can be enabled/disabled without restarting the [http://www.mysqueezebox.com/download Logitech Media Server] after the initial installation
+  * The plugin can be enabled/disabled without restarting the  server after the initial installation
 
 V 1.1
   * The user can select between Main, Zone 2 and Zone 3
-  * Optionally the plugin can set the Squeezebox volume from the amplifier volume at track changes
+  * Optionally the plugin can sync the player volume from the AVR volume at track changes
 
 V 1.2
-  * Minor performance support when using multiple synched players
+  * Minor performance support when using multiple synced players
 
 V 1.3
   * Minor performance improvements
@@ -35,16 +34,15 @@ V 1.4
   * Repo file now supports SBS 7.4
 
 V 1.5
-  * Added the ability to control the DENON audio settings using the iPeng application during playback.
+  * Added the ability to control the AVR audio settings using the iPeng application during playback.
 
 V 1.6
   * Supports 100% volume setting on players with iPeng 1.2.5 and greater.  Volume control has been changed to be less linear with more loudness in the lower settings.
 
 V1.7
-  * Supports .5 settings on volume adjustment to Denon
+  * Supports .5 settings on volume adjustment to Denon AVR
 
 V1.8
-  * Supports [http://www.mysqueezebox.com/download Logitech Media Server]
   * Enhancements to the performance of volume settings and receiver options
 
 V 1.9
@@ -57,7 +55,7 @@ V 1.9.2
   * Fixes for Quick Select feature when unit already on
 
 V 2.0
-  * Adds Quick Select delay when powering on AVP/AVR
+  * Adds Quick Select delay when powering on AVR
 
 V 2.1
 * Retracted.
@@ -89,13 +87,13 @@ V 4.1
 * Allow for on-the-fly switching between fixed and variable player output level
 
 V 4.2
-* Don't power off the AVP/AVR when player is turned off after the input source has been changed (main zone only)
+* Don't power off the AVR when player is turned off after the input source has been changed (main zone only)
 * Add channel volume slider controls to the client plugin menu for all zones
 * Add preamp volume slider to the client plugin menu for all zones when the player is in variable output mode (not fixed at 100%)
-* Reset AVP/AVR volume back to its initial value prior to dynamically switching from variable to fixed output mode
-* Fortify the initial client plugin menu population logic to allow for retrying failed calls, and only repopulate the menu when the player is power cycled or the Quick Select is reinvoked via the double pause shortcut
-* Add relative dB values to the maximum AVP/AVR volume setting in the plugin setup menu
-* Prevent the Squeezebox Touch from setting the AVP/AVR volume to 100% when switching from variable to fixed output mode due to a firmware bug
+* Reset AVR volume back to its initial value prior to dynamically switching from variable to fixed output mode
+* Fortify the initial client plugin menu population logic to allow for retrying failed calls, and only repopulate the menu when the player is power cycled or the Quick Select is re-invoked via the double pause shortcut
+* Add relative dB values to the maximum AVR volume setting in the plugin setup menu
+* Prevent a Squeezebox Touch from setting the AVP/AVR volume to 100% when switching from variable to fixed output mode due to a firmware bug
 
 V 4.2.1
 * Bug fixes
@@ -195,3 +193,7 @@ V4.7.4
 
 V4.7.5
 * Fix a possible loop condition that could occur during AVR "power on" processing.
+
+V5.0
+* First release for the Lyrion Music Server era. Update menus and wiki pages to reflect the name change
+* Repopulate the Model Name attribute of players using the plugin with "Denon/Marantz AVR" to facilitate analytics.
