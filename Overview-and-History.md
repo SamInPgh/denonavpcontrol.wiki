@@ -1,7 +1,7 @@
-A [Lyrion Music Server](https://lyrion.org) plugin to control a networked Denon or Marantz AVR from from any SqueezeBox Classic, Receiver, Radio or Touch, as well as from software-based players such as Squeezelite.
+A [Lyrion Music Server](https://lyrion.org) plugin to control a networked Denon or Marantz AVR (Audio/Video Receiver) from from any SqueezeBox Classic, Receiver, Radio or Touch, as well as from software-based players such as Squeezelite.
 
 # Introduction
-This Lyrion Music Server plugin will turn on and off a networked Denon or Marantz amplifier/receiver when a connected player is turned on/off or a song is played. The plugin will optionally set one of the Quick Select modes or Input Sources, and set the volume of the player to match the amplifier volume. The user can specify an optional delay timer and set the maximum volume level they wish the amplifier to be set to when controlling the player. The AVR's audio settings can also be modified during playback when using client applications such as iPeng (iOS), Squeezer (Android) and Material Skin (Web/Android/iOS).
+This plugin will turn on and off a networked Denon or Marantz AVR when a connected player is turned on/off or a song is played. The plugin will optionally set one of the Quick Select modes or Input Sources, and set the volume of the player to match the AVR volume. The user can specify an optional delay timer and set the maximum volume level they wish the AVR to be set to when controlling the player. The AVR's audio settings can also be modified during playback when using client applications such as iPeng (iOS), Squeezer (Android) and Material Skin (Web/Android/iOS).
 
 The plugin uses the Denon/Marantz serial protocol over a wireless or wired network and therefore a network connection between the [Lyrion Music Server](https://lyrion.org) and the AVR must be available. 
 
@@ -11,10 +11,10 @@ The plugin has been tested with many Denon and Marantz AVR's and with players li
  The plugin supports the following features:
 
 V 1.0
-  * Turns the Denon amplifier on when the user turns on a player or plays a song
-  * Puts the Denon amplifier in standby when the user turns the player off
-  * Changes the volume of the Denon amplifier when the user changes the player volume
-  * Adjusts the player volume to the default setting of the Denon amplifier when turned on
+  * Turns the AVR on when the user turns on a player or plays a song
+  * Puts the AVR in standby when the user turns the player off
+  * Changes the volume of the AVR when the user changes the player volume
+  * Adjusts the player volume to the default setting of the AVR when turned on
   * Optionally sets one of the three Denon Quick Select modes when turned on
   * The user specifies the maximum volume the AVR can be set to
   * The user can pick an optional on and/or off delay timer
