@@ -1,11 +1,11 @@
 A [Lyrion Music Server](https://lyrion.org) plugin to control a networked Denon or Marantz AVR (Audio/Video Receiver) from any SqueezeBox Classic, Receiver, Radio or Touch, as well as from software-based players such as Squeezelite.
 
 # Introduction
-This plugin will turn on and off a networked Denon or Marantz AVR when a connected player is turned on/off or a song is played. The plugin will optionally set one of the Quick Select modes or Input Sources, and set the volume of the player to match the AVR volume. The user can specify an optional delay timer and set the maximum volume level they wish the AVR to be set to when controlling the player. The AVR's audio settings can also be modified during playback when using client applications such as iPeng (iOS), Squeezer (Android) and Material Skin (Web/Android/iOS).
+This plugin will turn on and off a network connected Denon or Marantz AVR when a Lyrion player is turned on/off or a song is played. The plugin will optionally set one of the Quick Select modes or Input Sources, and synchronize the volume of the player to that of the AVR. The user can set the maximum volume level they wish the AVR to be set to when controlling the player and optionally poll the AVR at user-specified intervals for power status and volume changes. The AVR's audio settings can also be modified during playback when using client applications such as iPeng (iOS), Squeezer (Android) and Material Skin (Web/Android/iOS).
 
-The plugin uses the Denon/Marantz serial protocol over a wireless or wired network and therefore a network connection between the [Lyrion Music Server](https://lyrion.org) and the AVR must be available. 
+The plugin uses the Denon/Marantz telnet protocol over a wireless or wired network and therefore a network connection between the [Lyrion Music Server](https://lyrion.org) and the AVR must be available. 
 
-The plugin has been tested with many Denon and Marantz AVR's and with players like the Squeezebox Receiver and Touch as well as software players such as Squeezelite. It should work with any Denon/Marantz AVR that supports the Denon serial protocol over a network, and with other Squeezebox-compatible players as well. As far as client apps, the plugin has been tested with Apple iOS devices (Touch, iPhone and iPad) using iPeng, and Android devices using Squeezer and the Material Skin Android wrapper. It also works with the Squeezelite-X app under Windows and, of course, with the web-based LMS client app and the [Material Skin](https://github.com/CDrummond/lms-material/wiki/Detailed-Information) client.
+The plugin has been tested with many Denon and Marantz AVR's and with players like the Squeezebox Receiver and Touch as well as software players such as Squeezelite. It should work with any Denon/Marantz AVR that supports the Denon telnet protocol over a network, and with other Squeezebox-compatible players as well. As far as client apps, the plugin has been tested with Apple iOS devices (Touch, iPhone and iPad) using iPeng, and Android devices using Squeezer and the Material Skin Android wrapper. It also works with the Squeezelite-X app under Windows and, of course, with the web-based LMS client app and the [Material Skin](https://github.com/CDrummond/lms-material/wiki/Detailed-Information) client.
  
 # Details
  The plugin supports the following features:
@@ -197,3 +197,11 @@ V4.7.5
 V5.0
 * First release for the Lyrion Music Server era. Update menus and wiki pages to reflect the name change
 * Repopulate the Model Name attribute of players using the plugin with "Denon/Marantz AVR" to facilitate analytics.
+
+V5.1
+* Add input validation to the IP Address menu field to guard against typos.
+* Improve the usefulness of "Warning" and "Debug" logging messages originating from TCP socket errors.
+
+V5.2
+* Add the ability to keep the player and AVR in sync by optionally polling the AVR for power status and volume level at intervals chosen by the user from predefined ranges of 5-60 seconds for power status and 0-30 seconds for volume (0 turns polling "off", with synchronization done only at song changes).
+* Extensive improvements to TCP socket communication handling, making state management and error handling much more robust.
