@@ -16,7 +16,7 @@ If the LMS player's Volume Control is configured in the Audio settings to always
 
 If the player's Volume Control preference in the Audio settings menu is set to "Volume controls adjust outputs" (variable output mode), then the LMS player/client will control the volume, acting as a preamp to the AVR's amplifier section, and the AVR's preamp level will not change. Client muting/unmuting requests will also be handled at the LMS player level rather than by the AVR. The AVR's preamp level can be adjusted via the client plugin menu (iPeng, Squeezer and Material Skin only) when running in variable output mode (see below).
 
-Optionally, if you have selected the setup menu option for the plugin to sync any volume changes made directly to the AVR back to the player and you are running with the LMS output level fixed at 100%, this volume synchronization will occur at every track change. This option should only be selected if the AVR remote is often used to change the volume while the plugin is in use. Otherwise, it serves no purpose and adds unnecessary network overhead.
+If you have selected the setup menu option for the plugin to synchronize volume changes made directly to the AVR back to the player and you are running with the player output level fixed at 100%, this volume synchronization will occur at every track change and additionally at the polling interval (in seconds) specified in that menu option. This option need only be selected if the AVR remote is often used to change the volume while the plugin is in use. Otherwise, it serves no real purpose and should be left unchecked.
 
 * Note: If you are using the Android app Squeeze Ctrl to control the player and you want to use the 100% volume feature, you will have to make a change to that app's settings. Go to Preferences > Controls > Fixed Volume Send Command.
 
@@ -29,7 +29,7 @@ There is no change in how you would use the [Denon/Marantz AVR Control](https://
 
 For iPeng and Material Skin, simply select the player that the plugin is configured for and press the appropriate power icon.  When turned on the player icon will be highlighted. For Squeezer just select the "Turn On" menu item for the appropriate player.
 
-Note that if your player is off and you press the Play (>) icon, the plugin will automatically turn on the AVR.  Because of the delay in turning the unit on, the early part of the track may not be heard in some cases. If you are experiencing this, try increasing the Quick Select delay value in the player plugin menu to 5 seconds or more.
+Note that if your player is off and you press the Play (>) icon, the plugin will automatically turn on the AVR before beginning playback.  Because of the time involved in turning the unit on and switching to the desired input, the beginning of the track may not be heard in some cases, depending on the particular AVR. If you are experiencing this problem, try increasing the Quick Select delay value in the player plugin menu until it no longer occurs.
 
 In iPeng, to turn the system off just select the player icon. In Squeezer, select the menu item. It will become un-highlighted and the AVR will automatically go into Standby mode if the input associated with the player is currently active. In Material Skin, press the power toggle icon next to the player name.
 
