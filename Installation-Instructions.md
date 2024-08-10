@@ -53,8 +53,17 @@ Enter the number of seconds that you want the plugin to wait after powering on t
 ## Maximum volume of AVR
 Enter the maximum volume you want the plugin to adjust the AVR to when making volume adjustments. 100% volume at the Lyrion player will be limited to this value on the AVR. It is suggested that you limit the volume to no more than 70 (-10dB).  Volume adjustments to the player will vary from 0 (-80dB) on the AVR to whatever maximum setting you have chosen here.  What is displayed for the player's volume (0-100) will represent an approximate percentage of this value (subject to a slightly non-linear algorithm). For example if you set the *Maximum Volume of AVR* to 80 (0dB), a volume of 50 for the player volume would result in the AVR being set to about 40 (-40dB). 
 
+## Enable synching the power?
+If you want to poll the AVR's power status at regular intervals to keep the player and AVR synchronized, check this box and enter the desired polling interval in the next menu setting.
+
+## Polling interval for power synchronization
+Enter the polling interval in seconds for power synchronization. The valid range is 5 to 60 seconds, with a default of 60.
+
 ## Enable synching the volume?
-If you wish to have the AVR's volume adjust the Lyrion player's volume at each track change, enable this checkbox. This will allow volume changes made directly to the AVR to change the player's volume indicator. The default is to not sync the volume except as noted below. If you don't plan on adjusting the AVR volume independently of the player controls, this option will do nothing other than cause extra commands to be processed by the AVR and should be left unchecked.
+If you want to synchronize the player's volume to the AVR volume at each track change, and optionally at regular intervals, enable this checkbox. This will cause volume changes on the AVR to change the player's volume indicator. Note: This option requires power syncing to be enabled.
+
+## Polling interval for volume synchronization
+Enter the polling interval in seconds for volume synchronization. The valid range is 0 (sync only at track changes) to 30 seconds, with a default of 0.
 
 ### Additional Comments on Volume Settings
 Note that when the player is first started, after about 5 seconds the plugin will match the Squeezebox volume to reflect what is currently set on the AVR. The AVR will not have its volume changed until you adjust it via the player controls. It is suggested that you set the *Volume Control* option of the player's Audio Settings to *Output level is fixed at 100%*. This will cause all LMS volume changes to be made directly to the AVR, preventing the player from altering the audio signal in its firmware/software and resulting in a purer ("bit perfect") digital signal to the AVR.
@@ -74,6 +83,6 @@ If you wish to be able to change various AVR audio settings such as power, zone,
 If you wish to be able to separately control the power and volume of multiple zones of the AVR by switching between them from the *AVR Settings* menu, select this option. Note that this checkbox is only available when the **Enable audio settings menus?** option is selected.
 
 ## Multichannel stereo configuration
-This setting is used by the client plugin audio control menu to determine which channels to display in the *Channel Level Adjustment* menu.  Select the speaker configuration corresponding most closely to that of the AVR zone being controlled by the player. Use the default of *3.1* for systems that do not include surround speakers. Otherwise, choose the appropriate option from the list. 
+This setting is used by the client plugin *AVR Settings* menu to determine which channels to display in the *Channel Level Adjustment* submenu.  Select the speaker configuration corresponding most closely to that of the AVR zone being controlled by the player. Use the default of *3.1* for systems that do not include surround speakers. Otherwise, choose the appropriate option from the list. 
 
 * Note: All players controlling secondary AVR zones will ignore this setting and default to stereo mode.
