@@ -205,3 +205,9 @@ V5.1
 V5.2
 * Add the ability to keep the player and AVR in sync by optionally polling the AVR for power status and volume level at intervals chosen by the user from predefined ranges of 5-60 seconds for power status and 0-30 seconds for volume (0 turns polling "off", with synchronization done only at song changes).
 * Extensive improvements to TCP socket communication handling, making state management and error handling much more robust.
+
+V5.2.1
+* Bug fixes
+
+V5.3
+* Add support for the Marantz MODEL M1 and Denon Home Amp streaming amplifiers, including changes to handle the new (and undocumented) format of the 'MVnnn' volume command.
