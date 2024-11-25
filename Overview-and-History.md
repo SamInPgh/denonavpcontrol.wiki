@@ -211,3 +211,6 @@ V5.2.1
 
 V5.3
 * Add support for the Marantz MODEL M1 and Denon Home Amp streaming amplifiers, including changes to handle the new (and undocumented) format of the 'MVnnn' volume command.
+
+V5.3.1
+* Omit unused input sources from the "Input Source Select" audio settings menu and add missing "Tuner" and "HEOS Music" selections for HEOS branded AVRs.
