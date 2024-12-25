@@ -214,3 +214,6 @@ V5.3
 
 V5.3.1
 * Omit unused input sources from the "Input Source Select" audio settings menu and add missing "Tuner" and "HEOS Music" selections for HEOS branded AVRs.
+
+V5.3.2
+* Work around a WiiM player firmware change that prevents the user from setting the player's volume control to "Fixed at 100%".
