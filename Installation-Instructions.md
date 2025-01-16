@@ -47,6 +47,9 @@ Select from the pulldown which Quick/Smart Select option or Input Source you wou
 ## Zone Option
 Select the primary AVR zone you wish the plugin to control.  You may choose between Main, Zone 2, Zone 3, and Zone 4, depending on your AVR's capabilities. The plugin will default to Main. With the Multi-zone feature introduced in v4.7, zones other than the primary one can also be controlled by using the plugin's *AVR Settings* client menu.
 
+## Do not power AVR on until playback is started?
+Select this option if you would like to only power the AVR on when playback is started. This option is useful for SB hardware players that turn on automatically when plugged in, especially after a power outage. The default is "No".
+
 ## Delay to set the Input Select Option
 Enter the number of seconds that you want the plugin to wait after powering on the AVR before invoking the Quick Select or Input Source selection. The default is three seconds.
 
