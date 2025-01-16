@@ -85,7 +85,7 @@ Use this option to execute any of up to five Quick Select (Denon) or Smart Selec
 Use this option to change the input source of the current AVR zone. The active input source will be highlighted on the menu. Changing the source will also update the channel level menu to reflect the levels associated with the new source. Note that the source names displayed on the menu reflect customizations made by the user.
 
 ### [[https://github.com/aesculus/denonavpcontrol/blob/master/wiki/surround_modes.png|width=50px]] Surround Mode
-Use this option to select from the various surround modes in your receiver during playback. The menu will indicate which option has been selected.
+Use this option to select from various surround modes in your receiver during playback. The menu will indicate which option is currently active. If the current surround mode is not recognized by the plugin, none of the entries will be shown as selected. This can happen with some more recent AVR models, as more modes are constantly being added. However, any of the modes listed on the menu can be selected. 
 
 ### [[https://github.com/aesculus/denonavpcontrol/blob/master/wiki/room_eq.png|width=50px]] Room Equalizer
 Use this option to change the room or multi-equalizer settings in your receiver during playback. The menu will indicate which option has been selected.
