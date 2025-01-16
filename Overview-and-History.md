@@ -217,3 +217,6 @@ V5.3.1
 
 V5.3.2
 * Work around a WiiM player firmware change that prevents the user from setting the player's volume control to "Fixed at 100%".
+
+V5.3.3
+* Add a player menu option to only power the AVR on when playback is started, and not when the player is turned on. This is useful for some SB hardware devices that turn on automatically when power is applied. Support newer "DTS Neural:X" and "DTS: Virtual:X" surround modes in Audio Settings menus. Fix a potential loop in AVR initializion when the current surround mode is unrecognized.
