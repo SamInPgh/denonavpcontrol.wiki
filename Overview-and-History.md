@@ -222,3 +222,7 @@ V5.3.3
 * Add a player menu option to only power the AVR on when playback is started, and not when the player is turned on. This is useful for some SB hardware devices that turn on automatically when power is applied. 
 * Support newer "DTS Neural:X" and "DTS: Virtual:X" surround modes in Audio Settings menus. 
 * Fix a potential loop in AVR initializion when the current surround mode is unrecognized.
+
+V5.3.4
+* Add better support for synced players, including those that are members of a Group player.
+* Bypass populating the AVR Input Source table when none of the players are using the Audio Settings menus.
