@@ -226,3 +226,7 @@ V5.3.3
 V5.3.4
 * Add better support for synced players, including those that are members of a Group player.
 * Bypass populating the AVR Input Source table when none of the players are using the Audio Settings menus.
+
+V5.4
+* Implement a method of marking a player with volume control fixed at 100% as being managed by a plugin that needs to be notified of volume changes by client apps such as Material Skin or Squeeze Ctrl so that these apps can use it in place of a generic user option to pass on volume changes for all fixed volume players.
+* For players using the Power Sync polling option to poll the AVR's power status, only use the specified polling interval when the player is OFF. When the player is ON, always poll at 30-second intervals.
