@@ -230,3 +230,4 @@ V5.3.4
 V5.4
 * Implement a method of marking a player with volume control fixed at 100% as being managed by a plugin that needs to be notified of volume changes by client apps such as Material Skin or Squeeze Ctrl so that these apps can use it in place of a generic user option to pass on volume changes for all fixed volume players.
 * For players using the Power Sync polling option to poll the AVR's power status, only use the specified polling interval when the player is ON. When the player is OFF, always poll at 60-second intervals.
+* Check for an empty string in the AVR IP Address during player registration.
