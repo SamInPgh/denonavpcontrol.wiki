@@ -60,7 +60,7 @@ Enter the maximum volume you want the plugin to adjust the AVR to when making vo
 If you want to poll the AVR's power status at regular intervals to keep the player and AVR synchronized, check this box and enter the desired polling interval in the next menu setting.
 
 ## Polling interval for power synchronization
-Enter the polling interval in seconds for power synchronization. The valid range is 5 to 60 seconds, with a default of 60.
+Enter the polling interval in seconds to be used for power synchronization when the player is ON. The valid range is 5 to 60 seconds, with a default of 60. When the player is OFF, a polling interval of 60 seconds is used.
 
 ## Enable synching the volume?
 If you want to synchronize the player's volume to the AVR volume at each track change, and optionally at regular intervals, enable this checkbox. This will cause volume changes on the AVR to change the player's volume indicator. Note: This option requires power syncing to be enabled.
