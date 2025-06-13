@@ -232,3 +232,6 @@ V5.4
 * For players using the Power Sync polling option to poll the AVR's power status, only use the specified polling interval when the player is ON. When the player is OFF, always poll at 60-second intervals, lowering network overhead.
 * Check for an empty string in the AVR IP Address during player registration. (This should never occur but did anyway.)
 * Add player registration callback support for 'player reconnect' events, which were formerly ignored, potentially resulting in the state of a player being out of sync with the plugin.
+
+V5.4.1
+* Add support for newer single-zone streaming network amplifiers other than the Marantz MODEL M1 and Denon Home Amp. These include the Marantz 40n and 60n, as well as the Denon DNP- and PMA- series. 
