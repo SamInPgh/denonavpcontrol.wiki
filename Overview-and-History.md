@@ -235,3 +235,12 @@ V5.4
 
 V5.4.1
 * Add support for newer single-zone streaming network amplifiers other than the Marantz MODEL M1 and Denon Home Amp. These include the Marantz 40n and 60n, as well as the Denon DNP- and PMA- series. 
+
+V5.4.2
+* Fix problems beginning playback to powered off Denon/Marantz AVR UPnP players caused by buggy firmware (finally!).
+* Always turn AVR off when player is turned off and no Quick Select or AVR input source has been specified for the player.
+* Re-order the audio settings menu to make better sense.
+* Limit AVR Input source in menu to 16 characters, as the AVR's do.
+* Don't turn the AVR off from prefSetCallback() when changes are made for a powered off player.
+* Add an option to automatically pause the player when the AVR Zone associated with it is switched to another input.
+ 
