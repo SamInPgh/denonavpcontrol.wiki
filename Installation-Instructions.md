@@ -56,6 +56,17 @@ Enter the number of seconds that you want the plugin to wait after powering on t
 ## Maximum volume of AVR
 Enter the maximum volume you want the plugin to adjust the AVR to when making volume adjustments. 100% volume at the Lyrion player will be limited to this value on the AVR. It is suggested that you limit the volume to no more than 70 (-10dB).  Volume adjustments to the player will vary from 0 (-80dB) on the AVR to whatever maximum setting you have chosen here.  What is displayed for the player's volume (0-100) will represent an approximate percentage of this value (subject to a slightly non-linear algorithm). For example if you set the *Maximum Volume of AVR* to 80 (0dB), a volume of 50 for the player volume would result in the AVR being set to about 40 (-40dB). 
 
+### Additional Comments on Volume Settings
+Note that when the player is first started, after about 5 seconds the plugin will match the Squeezebox volume to reflect what is currently set on the AVR. The AVR will not have its volume changed until you adjust it via the player controls. It is suggested that you set the *Volume Control* option of the player's Audio Settings to *Output level is fixed at 100%*. This will cause all LMS volume changes to be made directly to the AVR, preventing the player from altering the audio signal in its firmware/software and resulting in a purer ("bit perfect") digital signal to the AVR.
+
+* Note: If you choose not to set your player to output 100% volume or you are connecting your player to the AVR via the analog outputs, this plugin will not send any volume changes to the AVR. Volume will be controlled by the Lyrion player itself and result in an attenuated signal being sent to the AVR. It will be up to you to set a reasonable volume on your amplifier to match the desired maximum output of your player. This value can be set initially via the AVR's Quick Select definition and subsequently modified using the *Preamp Volume* menu in the client plugin menu or using the AVR's remote.
+
+* Note: The plugin checks the status of the 100% Volume setting during the power on process and is also notified when the status is changed via LMS. It is advised that you make any change to this setting with the player at a low volume level in order to ensure you don't over-drive your speakers.
+
+* Note: If you are using the Android app Squeeze Ctrl to control the player, **DO NOT USE** the 100% volume feature unless you make a change to it's settings. **YOU CAN DAMAGE YOUR SPEAKERS**. Go to "Preferences->Controls->Fixed Volume Send Command" to set the client for 100% volume processing.
+
+* Note: If you are using the Material Skin client, you must make this change to support 100% volume processing:  Settings->Server->Material Skin->Fixed volume players => 'Display standard volume control'.
+
 ## Enable synching the power?
 If you want to poll the AVR's power status at regular intervals to keep the player and AVR synchronized, check this box and enter the desired polling interval in the next menu setting.
 
@@ -68,16 +79,8 @@ If you want to synchronize the player's volume to the AVR volume at each track c
 ## Polling interval for volume synchronization
 Enter the polling interval in seconds for volume synchronization. The valid range is 0 (sync only at track changes) to 30 seconds, with a default of 0.
 
-### Additional Comments on Volume Settings
-Note that when the player is first started, after about 5 seconds the plugin will match the Squeezebox volume to reflect what is currently set on the AVR. The AVR will not have its volume changed until you adjust it via the player controls. It is suggested that you set the *Volume Control* option of the player's Audio Settings to *Output level is fixed at 100%*. This will cause all LMS volume changes to be made directly to the AVR, preventing the player from altering the audio signal in its firmware/software and resulting in a purer ("bit perfect") digital signal to the AVR.
-
-* Note: If you choose not to set your player to output 100% volume or you are connecting your player to the AVR via the analog outputs, this plugin will not send any volume changes to the AVR. Volume will be controlled by the Lyrion player itself and result in an attenuated signal being sent to the AVR. It will be up to you to set a reasonable volume on your amplifier to match the desired maximum output of your player. This value can be set initially via the AVR's Quick Select definition and subsequently modified using the *Preamp Volume* menu in the client plugin menu or using the AVR's remote.
-
-* Note: The plugin checks the status of the 100% Volume setting during the power on process and is also notified when the status is changed via LMS. It is advised that you make any change to this setting with the player at a low volume level in order to ensure you don't over-drive your speakers.
-
-* Note: If you are using the Android app Squeeze Ctrl to control the player, **DO NOT USE** the 100% volume feature unless you make a change to it's settings. **YOU CAN DAMAGE YOUR SPEAKERS**. Go to "Preferences->Controls->Fixed Volume Send Command" to set the client for 100% volume processing.
-
-* Note: If you are using the Material Skin client, you must make this change to support 100% volume processing:  Settings->Server->Material Skin->Fixed volume players => 'Display standard volume control'.
+## Pause the player when the AVR source changes?
+Select this option if you want the player to be paused when the AVR input is switched away from the one corresponding to the player. Note: This option requires power syncing to be enabled, and the AVR input will be polled when the power is polled.
 
 ## Enable audio settings menus? 
 If you wish to be able to change various AVR audio settings such as power, zone, input source, quick select, surround mode, room equalizer, dynamic equalizer, restorer, dynamic volume, and channel volume on the AVR during playback, select this checkbox.  An additional "Denon/Marantz AVR Settings" menu will appear in the player menu (iPeng), the Settings menu (Squeezer), or the Player settings menu (Material Skin). NOTE: This option is not available for Marantz and Denon streaming network amplifiers.
