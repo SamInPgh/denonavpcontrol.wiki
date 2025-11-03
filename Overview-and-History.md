@@ -243,4 +243,7 @@ V5.4.2
 * Limit AVR Input source in menu to 16 characters, as the AVR's do.
 * Don't turn the AVR off from prefSetCallback() when changes are made for a powered off player.
 * Add an option to automatically pause the player when the AVR Zone associated with it is switched to another input.
- 
+
+V5.4.3
+* Go back to leaving the AVR on when the player is turned off and no QS or Input Source has been specified.
+* Prevent volume from being set to 100% when the player is turned off, due to WiiM firmware (mis)behavior.
