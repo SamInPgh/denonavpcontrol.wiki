@@ -247,3 +247,7 @@ V5.4.2
 V5.4.3
 * Go back to leaving the AVR on when the player is turned off and no QS or Input Source has been specified.
 * Prevent volume from being set to 100% when the player is turned off, due to WiiM firmware (mis)behavior.
+
+V5.4.4
+* Allow subwoofer level to be adjusted in the Audio Settings menu when surround mode is Direct or Pure Direct.
+* Normalize and reduce the size of the Audio Settings menu icons and adjust the main icon size to better match that of other Lyrion apps.
